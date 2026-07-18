@@ -1,0 +1,610 @@
+{
+  "audit": {
+    "checks": {
+      "all_concepts_have_acquired_synergistic_theorem": true,
+      "all_concepts_repair_grounded": true,
+      "all_selected_extents_new": true,
+      "all_selected_extents_nonempty": true,
+      "all_selected_extents_unique": true,
+      "conservative_extension_passed": true,
+      "irredundant_basis_audit_passed": true,
+      "positive_irredundant_basis_compression": true,
+      "rewritten_basis_irredundant": true,
+      "rewritten_theory_closure_equivalent": true,
+      "selected_concept_count_within_limit": true,
+      "v330_fail_closed_audit_passed": true
+    },
+    "passed": true
+  },
+  "authority": "derived concepts are advisory names; exact old-language definitions, finite semantics, and Horn-closure audits remain authoritative",
+  "basis_certificate": {
+    "algorithm": {
+      "claim_boundary": "closure-equivalent and irredundant under the declared order; not minimum-cardinality and not minimum-description-length",
+      "name": "ordered greedy Horn-redundancy elimination",
+      "removal_order": [
+        "premise width ascending",
+        "compression score descending",
+        "support descending",
+        "premises lexical",
+        "target lexical",
+        "statement id lexical"
+      ]
+    },
+    "audit": {
+      "checks": {
+        "all_basis_rules_exact": true,
+        "basis_entails_every_premise_minimal_rule": true,
+        "every_retained_rule_is_indispensable": true,
+        "strict_reduction_obtained": true
+      },
+      "passed": true
+    },
+    "identity_sha256": "4a4cfafae7f06babfcd0f5c24368e8269db1779e6ba88c1aaa606af1678657a0",
+    "irredundant_basis_rule_count": 264,
+    "irredundant_basis_width_distribution": {
+      "1": 61,
+      "2": 102,
+      "3": 101
+    },
+    "premise_minimal_rule_count": 1204,
+    "premise_minimal_width_distribution": {
+      "1": 172,
+      "2": 576,
+      "3": 456
+    },
+    "removed_redundant_rule_count": 940,
+    "removed_rule_ids_sha256": "6714961becf8100d6875cdca9cd0faa3b62950c9c8394b23cbbaad78ba11e062",
+    "schema_version": 3,
+    "source_sha256": {
+      "RESULT_THEOREM_MEMORY.json": "450cd3ba93fd8ca576407e444c3850b24830e3cb07fbd4ebada915969f674efb",
+      "theory_memory.py": "fc29cc85a2ee576b81b4b946298a9ec2eb7e023b8e71292348f7086cb4a4fa22",
+      "vocabulary_birth.py": "5760d1d505fd01be355f8445f21e3303ebd408d7334e0939a2bf1cbf102706af"
+    },
+    "title": "Deterministic Closure-Equivalent Irredundant Horn Basis",
+    "version": "3.4.2"
+  },
+  "candidate_pool": {
+    "eligibility_support_threshold": 2,
+    "eligible_pair_definition_count": 327,
+    "nonempty_new_pair_definition_count": 336,
+    "repair_grounded_candidate_count": 24,
+    "selected_concept_count": 4,
+    "standalone_positive_candidate_count": 4,
+    "support_one_new_pair_definition_count": 9,
+    "unique_new_eligible_extent_count": 274,
+    "unique_new_nonempty_extent_count": 275,
+    "unique_new_support_one_extent_count": 1
+  },
+  "claim_boundary": {
+    "computed": "4 repair-grounded exact derived predicates form the exact optimal positive-compression subset for one deterministic closure-equivalent irredundant basis under the declared token model; the definitional extension and rewritten theory are closure-equivalent to the old language",
+    "not_claimed": [
+      "a minimum-cardinality or minimum-description-length equivalent Horn basis",
+      "basis-independent compression",
+      "semantic novelty beyond definitional abbreviation",
+      "transfer beyond the complete three-state operation atlas",
+      "natural-language concept naming",
+      "autonomous modification of the exact verifier",
+      "open-ended mathematical intelligence"
+    ]
+  },
+  "compression": {
+    "basis_rules_rewritten_with_concepts": 13,
+    "basis_scope": "exact global subset optimization over repair-grounded canonical pair definitions relative to the declared deterministic irredundant basis; the basis itself is not claimed minimum",
+    "claim_boundary": "positive compression of one deterministic irredundant basis under one explicit token model; not a proof of a minimum equivalent basis or universal semantic utility",
+    "coding_model": "a k-premise Horn rule costs 2k+1 tokens (atoms, conjunctions, implication); each definition C iff P and Q costs five tokens; replacing P and Q by C saves two tokens",
+    "coding_model_sensitivity": [
+      {
+        "definition_token_cost_per_concept": 5,
+        "optimal_concept_count": 4,
+        "optimal_concept_ids": [
+          "concept_1d7de8222f169f4d",
+          "concept_326fc1311d398742",
+          "concept_d48dcb8b4c7d5f0c",
+          "concept_d80cf9f7f93d1577"
+        ],
+        "optimal_net_token_savings": 6
+      },
+      {
+        "definition_token_cost_per_concept": 6,
+        "optimal_concept_count": 1,
+        "optimal_concept_ids": [
+          "concept_d48dcb8b4c7d5f0c"
+        ],
+        "optimal_net_token_savings": 2
+      },
+      {
+        "definition_token_cost_per_concept": 8,
+        "optimal_concept_count": 0,
+        "optimal_concept_ids": [],
+        "optimal_net_token_savings": 0
+      },
+      {
+        "definition_token_cost_per_concept": 10,
+        "optimal_concept_count": 0,
+        "optimal_concept_ids": [],
+        "optimal_net_token_savings": 0
+      }
+    ],
+    "compression_is_positive": true,
+    "definition_cost_tokens": 20,
+    "exact_subset_count_evaluated": 16,
+    "expanded_theory_token_cost": 1394,
+    "irredundant_basis_rule_count": 264,
+    "irredundant_basis_token_cost": 1400,
+    "net_token_savings": 6,
+    "old_basis_entails_rewritten_theory_under_definitions": true,
+    "premise_minimal_rule_count": 1204,
+    "rewritten_basis_is_irredundant_with_definitions_fixed": true,
+    "rewritten_basis_rule_count_after_reminimization": 264,
+    "rewritten_basis_rule_count_before_reminimization": 264,
+    "rewritten_basis_token_cost": 1374,
+    "rewritten_rule_ids": [
+      "stmt_209fe035fd3cbb0bcda9",
+      "stmt_3bd857824a7635a881ee",
+      "stmt_565a337a39b14ad03b48",
+      "stmt_5ab1edd4e676fe60f3b9",
+      "stmt_5c1bf3cbea40d4e76b65",
+      "stmt_74da3650991290ba6a91",
+      "stmt_9d08599dc3a9e9a76a0a",
+      "stmt_aac03ef6b225c3a8e44a",
+      "stmt_aee61bbdb351a6ad3865",
+      "stmt_b46159f066366e797fcb",
+      "stmt_d2721e13e1eeca81a619",
+      "stmt_d50710e99a2f2bcc3371",
+      "stmt_d6b6ffb63d8363461e63"
+    ],
+    "rewritten_theory_entails_old_basis_under_definitions": true,
+    "selected_concept_count": 4,
+    "selected_concept_ids": [
+      "concept_1d7de8222f169f4d",
+      "concept_326fc1311d398742",
+      "concept_d48dcb8b4c7d5f0c",
+      "concept_d80cf9f7f93d1577"
+    ],
+    "selection_is_exact_global_optimum_for_fixed_basis_and_candidates": true,
+    "standalone_positive_candidate_count": 4
+  },
+  "concepts": [
+    {
+      "certified_alias_summary": {
+        "acquired_synergistic_theorem_count": 1,
+        "acquired_theorem_count": 1,
+        "basis_width_two_theorem_count": 1,
+        "exact_theorem_count": 2,
+        "repair_parent_counterexample_count": 1,
+        "synergistic_target_count": 1
+      },
+      "concept_id": "concept_1d7de8222f169f4d",
+      "definition": {
+        "atoms": [
+          "simple",
+          "unary_permutation_count_ge_2"
+        ],
+        "operator": "and"
+      },
+      "definition_aliases": [
+        [
+          "simple",
+          "unary_permutation_count_ge_2"
+        ]
+      ],
+      "extent_sha256": "1d7de8222f169f4da0142d3760ce92e3ed0b3f2f4170b30d68bcc24139f0eae8",
+      "provenance": {
+        "acquired_synergistic_theorem_count": 1,
+        "acquired_synergistic_theorem_ids": [
+          "stmt_d6b6ffb63d8363461e63"
+        ],
+        "acquired_theorem_count": 1,
+        "acquired_theorem_ids": [
+          "stmt_d6b6ffb63d8363461e63"
+        ],
+        "repair_parent_counterexample_count": 1,
+        "repair_parent_counterexample_ids": [
+          "stmt_8b6a3a94a2777e626e66"
+        ]
+      },
+      "rank": 1,
+      "support": 10065,
+      "utility": {
+        "exact_theorem_count": 2,
+        "exact_theorem_targets": [
+          "short_binary_closure_size_ge_6",
+          "surjective"
+        ],
+        "irredundant_basis_rewrite_count": 3,
+        "irredundant_basis_rewrite_rule_ids": [
+          "stmt_209fe035fd3cbb0bcda9",
+          "stmt_d50710e99a2f2bcc3371",
+          "stmt_d6b6ffb63d8363461e63"
+        ],
+        "standalone_net_token_savings": 1,
+        "synergistic_target_count": 1,
+        "synergistic_targets": [
+          "short_binary_closure_size_ge_6"
+        ]
+      }
+    },
+    {
+      "certified_alias_summary": {
+        "acquired_synergistic_theorem_count": 1,
+        "acquired_theorem_count": 2,
+        "basis_width_two_theorem_count": 1,
+        "exact_theorem_count": 3,
+        "repair_parent_counterexample_count": 2,
+        "synergistic_target_count": 2
+      },
+      "concept_id": "concept_326fc1311d398742",
+      "definition": {
+        "atoms": [
+          "orbit_size_eq_3",
+          "short_binary_closure_size_ge_6"
+        ],
+        "operator": "and"
+      },
+      "definition_aliases": [
+        [
+          "orbit_size_eq_3",
+          "short_binary_closure_size_ge_6"
+        ]
+      ],
+      "extent_sha256": "326fc1311d398742b9e661281c5f4f60578b4b47f50ce9352e14c4a35a2ec5f7",
+      "provenance": {
+        "acquired_synergistic_theorem_count": 1,
+        "acquired_synergistic_theorem_ids": [
+          "stmt_189377bec1118b225623"
+        ],
+        "acquired_theorem_count": 2,
+        "acquired_theorem_ids": [
+          "stmt_189377bec1118b225623",
+          "stmt_5ce830d129fed345ecfd"
+        ],
+        "repair_parent_counterexample_count": 2,
+        "repair_parent_counterexample_ids": [
+          "stmt_7b8fd5f0154d950f3253",
+          "stmt_ca006e2e7194feacc173"
+        ]
+      },
+      "rank": 2,
+      "support": 183,
+      "utility": {
+        "exact_theorem_count": 3,
+        "exact_theorem_targets": [
+          "essential_both",
+          "proper_subalgebra_count_ge_1",
+          "surjective"
+        ],
+        "irredundant_basis_rewrite_count": 3,
+        "irredundant_basis_rewrite_rule_ids": [
+          "stmt_565a337a39b14ad03b48",
+          "stmt_5c1bf3cbea40d4e76b65",
+          "stmt_aee61bbdb351a6ad3865"
+        ],
+        "standalone_net_token_savings": 1,
+        "synergistic_target_count": 2,
+        "synergistic_targets": [
+          "essential_both",
+          "surjective"
+        ]
+      }
+    },
+    {
+      "certified_alias_summary": {
+        "acquired_synergistic_theorem_count": 1,
+        "acquired_theorem_count": 1,
+        "basis_width_two_theorem_count": 1,
+        "exact_theorem_count": 1,
+        "repair_parent_counterexample_count": 2,
+        "synergistic_target_count": 1
+      },
+      "concept_id": "concept_d48dcb8b4c7d5f0c",
+      "definition": {
+        "atoms": [
+          "commutative",
+          "short_binary_closure_size_ge_6"
+        ],
+        "operator": "and"
+      },
+      "definition_aliases": [
+        [
+          "commutative",
+          "short_binary_closure_size_ge_6"
+        ]
+      ],
+      "extent_sha256": "d48dcb8b4c7d5f0c42a40ce85b970c582ff07e764dfe5b05cad89f83a7683f70",
+      "provenance": {
+        "acquired_synergistic_theorem_count": 1,
+        "acquired_synergistic_theorem_ids": [
+          "stmt_9d08599dc3a9e9a76a0a"
+        ],
+        "acquired_theorem_count": 1,
+        "acquired_theorem_ids": [
+          "stmt_9d08599dc3a9e9a76a0a"
+        ],
+        "repair_parent_counterexample_count": 2,
+        "repair_parent_counterexample_ids": [
+          "stmt_7b8fd5f0154d950f3253",
+          "stmt_dde23edd02a344a7ff89"
+        ]
+      },
+      "rank": 3,
+      "support": 687,
+      "utility": {
+        "exact_theorem_count": 1,
+        "exact_theorem_targets": [
+          "essential_both"
+        ],
+        "irredundant_basis_rewrite_count": 4,
+        "irredundant_basis_rewrite_rule_ids": [
+          "stmt_3bd857824a7635a881ee",
+          "stmt_74da3650991290ba6a91",
+          "stmt_9d08599dc3a9e9a76a0a",
+          "stmt_aac03ef6b225c3a8e44a"
+        ],
+        "standalone_net_token_savings": 3,
+        "synergistic_target_count": 1,
+        "synergistic_targets": [
+          "essential_both"
+        ]
+      }
+    },
+    {
+      "certified_alias_summary": {
+        "acquired_synergistic_theorem_count": 1,
+        "acquired_theorem_count": 3,
+        "basis_width_two_theorem_count": 1,
+        "exact_theorem_count": 10,
+        "repair_parent_counterexample_count": 1,
+        "synergistic_target_count": 2
+      },
+      "concept_id": "concept_d80cf9f7f93d1577",
+      "definition": {
+        "atoms": [
+          "has_short_full_semilattice",
+          "unary_clone_size_ge_6"
+        ],
+        "operator": "and"
+      },
+      "definition_aliases": [
+        [
+          "has_short_full_semilattice",
+          "unary_clone_size_ge_6"
+        ]
+      ],
+      "extent_sha256": "d80cf9f7f93d1577411439371df95366a4fcf42008dca9e90cdb0fcce71d4d67",
+      "provenance": {
+        "acquired_synergistic_theorem_count": 1,
+        "acquired_synergistic_theorem_ids": [
+          "stmt_5ab1edd4e676fe60f3b9"
+        ],
+        "acquired_theorem_count": 3,
+        "acquired_theorem_ids": [
+          "stmt_3162c64f3267a8120b57",
+          "stmt_5ab1edd4e676fe60f3b9",
+          "stmt_9c6ad15de2157b69a69a"
+        ],
+        "repair_parent_counterexample_count": 1,
+        "repair_parent_counterexample_ids": [
+          "stmt_0be937fc22714a0953e7"
+        ]
+      },
+      "rank": 4,
+      "support": 198,
+      "utility": {
+        "exact_theorem_count": 10,
+        "exact_theorem_targets": [
+          "essential_both",
+          "has_two_state_term_retraction",
+          "proper_subalgebra_count_ge_1",
+          "rigid",
+          "short_binary_closure_size_ge_12",
+          "short_binary_closure_size_ge_6",
+          "simple",
+          "surjective",
+          "two_state_term_retraction_count_ge_2",
+          "unary_clone_size_ge_3"
+        ],
+        "irredundant_basis_rewrite_count": 3,
+        "irredundant_basis_rewrite_rule_ids": [
+          "stmt_5ab1edd4e676fe60f3b9",
+          "stmt_b46159f066366e797fcb",
+          "stmt_d2721e13e1eeca81a619"
+        ],
+        "standalone_net_token_savings": 1,
+        "synergistic_target_count": 2,
+        "synergistic_targets": [
+          "short_binary_closure_size_ge_12",
+          "simple"
+        ]
+      }
+    }
+  ],
+  "conservative_extension_certificate": {
+    "atomic_implication_elimination_checks": 2162,
+    "atomic_implication_elimination_mismatches": [],
+    "certificate_type": "finite definitional conservative extension",
+    "conservativity_statement": "Th(L_new) restricted to L_old equals Th(L_old)",
+    "definition_dependency_depth": 1,
+    "definition_membership_checks": 78732,
+    "definition_mismatches": [],
+    "definitions_are_nonrecursive": true,
+    "definitions_use_only_old_atoms": true,
+    "executable_scope_statement": "the implementation exhaustively checks all formulas of depth at most one over the expanded atoms and all nonreflexive atomic implications; the unrestricted formula theorem is mathematical, by structural induction",
+    "exhaustive_depth_one_formula_checks": 6721,
+    "exhaustive_depth_one_formula_mismatches": [],
+    "exhaustive_formula_depth_checked": 1,
+    "expanded_atom_count": 47,
+    "expanded_width_one_implication_count": 2162,
+    "expanded_width_one_vacuous_count": 0,
+    "expanded_width_one_valid_count": 226,
+    "formula_language": [
+      "atom",
+      "not",
+      "and",
+      "or",
+      "implies"
+    ],
+    "implications_involving_new_concepts": 356,
+    "mathematical_proof_method": "structural induction on the Boolean formula AST",
+    "old_atom_extent_count": 43,
+    "old_atoms_unchanged": true,
+    "old_statement_mismatches": [],
+    "old_statement_rechecks": 38829,
+    "operation_count": 19683,
+    "passed": true,
+    "structural_induction_statement": "for every formula phi generated by the declared Boolean grammar and every operation a, a satisfies phi iff a satisfies eliminate(phi)",
+    "translation": "recursively replace each new concept atom by its old-language conjunction definition",
+    "valid_implications_involving_new_concepts": 30
+  },
+  "identity_sha256": "0596116687a2078dd766b7c573ac1d8e979370afb890e351999ee9731c63e1c2",
+  "problem": {
+    "carrier": [
+      0,
+      1,
+      2
+    ],
+    "input_certified_counterexample_count": 991,
+    "input_certified_theorem_count": 720,
+    "old_language_atom_count": 43,
+    "old_width_one_two_statement_count": 38829,
+    "operation_count": 19683,
+    "primitive_operation": "w : A x A -> A"
+  },
+  "protocol": {
+    "admission_requirements": [
+      "nonempty support of at least two operations",
+      "extent not equivalent to an existing old-language atom",
+      "at least one acquired theorem requiring both defining atoms",
+      "at least one acquired one-premise counterexample parent",
+      "exact definition over all 19,683 operations",
+      "membership in the exact globally optimal positive-compression subset for the fixed irredundant basis"
+    ],
+    "basis_form": "deterministic closure-equivalent irredundant Horn basis",
+    "candidate_form": "nonrecursive conjunction of two canonical old-language atoms",
+    "concept_limit": 16,
+    "minimum_concept_support": 2,
+    "proposal_source": "v3.3.0 adaptive certified theorem and counterexample memory",
+    "selection_method": "enumerate every subset of standalone-positive candidates up to the concept limit; maximize covered irredundant-basis rules minus definition cost"
+  },
+  "schema_version": 3,
+  "source_sha256": {
+    "RESULT_SELF_TRAINING_MATHEMATICAL_AI.json": "1febda95db114dc79a5195b1d6aefe80bb577a119e1e0b60965bd079fa2c0bbe",
+    "RESULT_THEOREM_MEMORY.json": "450cd3ba93fd8ca576407e444c3850b24830e3cb07fbd4ebada915969f674efb",
+    "RESULT_TRAINING_TRACES.jsonl": "b12ca4ce93a591e19b9ece2e393e83f3f4f9303668fa3d2276dcbae3354dd082",
+    "atlas.py": "f971e171dc4865092555496b751822fe309253ff2a089e8864ef29250b64ce84",
+    "self_training_math_ai.py": "0d47c7a8e144d1edd46bc25c26ba3a8bd10aff70e9fd38a3fa0a550f9a6ef1b6",
+    "theory_memory.py": "fc29cc85a2ee576b81b4b946298a9ec2eb7e023b8e71292348f7086cb4a4fa22",
+    "vocabulary_birth.py": "5760d1d505fd01be355f8445f21e3303ebd408d7334e0939a2bf1cbf102706af"
+  },
+  "title": "Certified Vocabulary Birth over an Irredundant Theory Basis",
+  "upstream_v330_audit": {
+    "checks": {
+      "embedded_v330_audit_matches_recomputed": true,
+      "recomputed_v330_audit_passed": true,
+      "v330_identity_valid": true,
+      "v330_source_hashes_match_live_inputs": true
+    },
+    "passed": true,
+    "recomputed_audit": {
+      "check_count": 16,
+      "checks": [
+        {
+          "detail": 0,
+          "name": "sealed_test_never_acquired",
+          "passed": true
+        },
+        {
+          "detail": 2048,
+          "name": "adaptive_budget_exact",
+          "passed": true
+        },
+        {
+          "detail": 2048,
+          "name": "baseline_budget_exact",
+          "passed": true
+        },
+        {
+          "detail": {
+            "adaptive": 720,
+            "baseline": 192
+          },
+          "name": "adaptive_theorem_yield_exceeds_baseline",
+          "passed": true
+        },
+        {
+          "detail": {
+            "adaptive": 0.8844576939410697,
+            "baseline": 0.8639211386802307
+          },
+          "name": "adaptive_auc_exceeds_baseline",
+          "passed": true
+        },
+        {
+          "detail": {
+            "adaptive": 0.6807587638726657,
+            "baseline": 0.4803233837746788
+          },
+          "name": "adaptive_average_precision_exceeds_baseline",
+          "passed": true
+        },
+        {
+          "detail": {
+            "final": 0.8844576939410697,
+            "first": 0.6722050023183329
+          },
+          "name": "adaptive_auc_improves_over_first_cycle",
+          "passed": true
+        },
+        {
+          "detail": null,
+          "name": "adaptive_memory_monotone",
+          "passed": true
+        },
+        {
+          "detail": 720,
+          "name": "theorem_certificates_exact",
+          "passed": true
+        },
+        {
+          "detail": 991,
+          "name": "counterexample_certificates_exact",
+          "passed": true
+        },
+        {
+          "detail": 337,
+          "name": "vacuous_rejections_exact",
+          "passed": true
+        },
+        {
+          "detail": null,
+          "name": "all_acquired_from_train_partition",
+          "passed": true
+        },
+        {
+          "detail": 38829,
+          "name": "label_firewall_public_schema",
+          "passed": true
+        },
+        {
+          "detail": 9159,
+          "name": "repair_tasks_are_width_two",
+          "passed": true
+        },
+        {
+          "detail": null,
+          "name": "source_hashes_bound",
+          "passed": true
+        },
+        {
+          "detail": 202,
+          "name": "globally_minimal_memory_nonempty",
+          "passed": true
+        }
+      ],
+      "passed": true,
+      "passed_count": 16,
+      "schema_version": 1,
+      "version": "3.3.0"
+    }
+  },
+  "version": "3.4.2"
+}

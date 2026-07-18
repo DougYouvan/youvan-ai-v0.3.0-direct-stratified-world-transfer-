@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+title: "Youvan.ai v0.3.0: Prospective Source-Theorem Transfer to a Direct Stratified Four-State Operation Benchmark"
+message: "If you use this software or its result artifacts, please cite this release."
+type: software
+authors:
+  - family-names: Youvan
+    given-names: Douglas C.
+version: 0.3.0
+date-released: 2026-07-18
+license: MIT
+repository-code: "https://github.com/DougYouvan/youvan-ai-v0.3.0-direct-stratified-world-transfer"
+url: "https://youvan.ai"
+keywords:
+  - self-training mathematical AI
+  - prospective theorem transfer
+  - direct stratified four-state benchmark
+  - finite universal algebra
+  - exact finite verification
+  - benchmark-complete theory recall
+  - shape-identical tie controls
+  - source theorem memory
+  - four-element algebras
+  - counterexample certification
+  - theory-preserving ontogenesis

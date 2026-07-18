@@ -1,0 +1,5104 @@
+{
+  "algorithm": {
+    "claim_boundary": "closure-equivalent and irredundant under the declared order; not minimum-cardinality and not minimum-description-length",
+    "name": "ordered greedy Horn-redundancy elimination",
+    "removal_order": [
+      "premise width ascending",
+      "compression score descending",
+      "support descending",
+      "premises lexical",
+      "target lexical",
+      "statement id lexical"
+    ]
+  },
+  "audit": {
+    "checks": {
+      "all_basis_rules_exact": true,
+      "basis_entails_every_premise_minimal_rule": true,
+      "every_retained_rule_is_indispensable": true,
+      "strict_reduction_obtained": true
+    },
+    "passed": true
+  },
+  "identity_sha256": "4a4cfafae7f06babfcd0f5c24368e8269db1779e6ba88c1aaa606af1678657a0",
+  "irredundant_basis_rule_count": 264,
+  "irredundant_basis_width_distribution": {
+    "1": 61,
+    "2": 102,
+    "3": 101
+  },
+  "premise_minimal_rule_count": 1204,
+  "premise_minimal_width_distribution": {
+    "1": 172,
+    "2": 576,
+    "3": 456
+  },
+  "removed_redundant_rule_count": 940,
+  "removed_rule_ids_sha256": "6714961becf8100d6875cdca9cd0faa3b62950c9c8394b23cbbaad78ba11e062",
+  "rules": [
+    {
+      "compression_score": 14.17242751,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 1,
+      "premises": [
+        "short_binary_closure_size_ge_12"
+      ],
+      "statement_id": "stmt_83c03d8df413f15bdca3",
+      "support": 18463,
+      "target": "essential_both",
+      "target_support": 19632,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 14.17242751,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 1,
+      "premises": [
+        "short_binary_closure_size_ge_12"
+      ],
+      "statement_id": "stmt_ea641f8e0342bfe6268f",
+      "support": 18463,
+      "target": "short_binary_closure_size_ge_6",
+      "target_support": 19489,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 14.13771164,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 1,
+      "premises": [
+        "has_two_state_term_retraction"
+      ],
+      "statement_id": "stmt_d0c8945f6a2a260d8161",
+      "support": 18024,
+      "target": "rigid",
+      "target_support": 19422,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 13.96668569,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 1,
+      "premises": [
+        "simple"
+      ],
+      "statement_id": "stmt_2c2f3f68f2ad4026629b",
+      "support": 16009,
+      "target": "surjective",
+      "target_support": 18150,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 13.88426593,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 1,
+      "premises": [
+        "two_state_term_retraction_count_ge_2"
+      ],
+      "statement_id": "stmt_395571be5bf245ae48a9",
+      "support": 15120,
+      "target": "essential_both",
+      "target_support": 19632,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 13.88426593,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 1,
+      "premises": [
+        "two_state_term_retraction_count_ge_2"
+      ],
+      "statement_id": "stmt_a3cbd1ac08ad4a17c5b5",
+      "support": 15120,
+      "target": "has_two_state_term_retraction",
+      "target_support": 18024,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 13.88426593,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 1,
+      "premises": [
+        "two_state_term_retraction_count_ge_2"
+      ],
+      "statement_id": "stmt_faa0483f373925d2edef",
+      "support": 15120,
+      "target": "unary_clone_size_ge_3",
+      "target_support": 16416,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 13.69163448,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 1,
+      "premises": [
+        "short_binary_closure_size_ge_24"
+      ],
+      "statement_id": "stmt_da110ee252a12ac8b290",
+      "support": 13230,
+      "target": "short_binary_closure_size_ge_12",
+      "target_support": 18463,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 13.47914869,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 1,
+      "premises": [
+        "unary_clone_size_ge_6"
+      ],
+      "statement_id": "stmt_0844431e6f610da83829",
+      "support": 11418,
+      "target": "two_state_term_retraction_count_ge_2",
+      "target_support": 15120,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 13.38032577,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 1,
+      "premises": [
+        "unary_permutation_count_ge_2"
+      ],
+      "statement_id": "stmt_e663240ccbd321182e06",
+      "support": 10662,
+      "target": "surjective",
+      "target_support": 18150,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 13.32656993,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 1,
+      "premises": [
+        "has_short_two_state_meet_bridge"
+      ],
+      "statement_id": "stmt_a2d8044e12d1bc4df982",
+      "support": 10272,
+      "target": "essential_both",
+      "target_support": 19632,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 13.32656993,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 1,
+      "premises": [
+        "has_short_two_state_meet_bridge"
+      ],
+      "statement_id": "stmt_eaf17afef4b9bdd558dc",
+      "support": 10272,
+      "target": "has_two_state_term_retraction",
+      "target_support": 18024,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 13.09589146,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 1,
+      "premises": [
+        "unary_clone_size_ge_9"
+      ],
+      "statement_id": "stmt_11c639a7dd8205937fa4",
+      "support": 8754,
+      "target": "unary_clone_size_ge_6",
+      "target_support": 11418,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 13.06288938,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 1,
+      "premises": [
+        "two_state_term_retraction_count_ge_4"
+      ],
+      "statement_id": "stmt_14c84072af6730caee22",
+      "support": 8556,
+      "target": "surjective",
+      "target_support": 18150,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 13.06288938,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 1,
+      "premises": [
+        "two_state_term_retraction_count_ge_4"
+      ],
+      "statement_id": "stmt_a90fa14db6fc3ece1327",
+      "support": 8556,
+      "target": "unary_clone_size_ge_9",
+      "target_support": 8754,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 12.0313566,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 1,
+      "premises": [
+        "proper_subalgebra_count_ge_3"
+      ],
+      "statement_id": "stmt_c280a2ff5c1f9ae4d2c0",
+      "support": 4185,
+      "target": "proper_subalgebra_count_ge_1",
+      "target_support": 15795,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 11.89822347,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 1,
+      "premises": [
+        "unary_clone_size_ge_15"
+      ],
+      "statement_id": "stmt_937f03e2d76af425071d",
+      "support": 3816,
+      "target": "short_binary_closure_size_ge_12",
+      "target_support": 18463,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 11.89822347,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 1,
+      "premises": [
+        "unary_clone_size_ge_15"
+      ],
+      "statement_id": "stmt_dcdc29012246b06dba8a",
+      "support": 3816,
+      "target": "unary_clone_size_ge_9",
+      "target_support": 8754,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 11.89822347,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 1,
+      "premises": [
+        "unary_clone_size_ge_15"
+      ],
+      "statement_id": "stmt_1b9c3d3a18a660ddca04",
+      "support": 3816,
+      "target": "unary_permutation_count_ge_2",
+      "target_support": 10662,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 11.88226093,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 1,
+      "premises": [
+        "full_unary_clone"
+      ],
+      "statement_id": "stmt_27e348993640d18050ca",
+      "support": 3774,
+      "target": "simple",
+      "target_support": 16009,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 11.88226093,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 1,
+      "premises": [
+        "full_unary_clone"
+      ],
+      "statement_id": "stmt_2ae250f9080fa52514d0",
+      "support": 3774,
+      "target": "unary_clone_size_ge_15",
+      "target_support": 3816,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 10.58025857,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 1,
+      "premises": [
+        "output_size_eq_2"
+      ],
+      "statement_id": "stmt_a19e19b13549cc0fc386",
+      "support": 1530,
+      "target": "nontrivial_congruence_count_ge_1",
+      "target_support": 3674,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 10.58025857,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 1,
+      "premises": [
+        "output_size_eq_2"
+      ],
+      "statement_id": "stmt_1f4394f76a5ff10641a4",
+      "support": 1530,
+      "target": "proper_subalgebra_count_ge_1",
+      "target_support": 15795,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 10.58025857,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 1,
+      "premises": [
+        "output_size_eq_2"
+      ],
+      "statement_id": "stmt_aae0608947f29017f643",
+      "support": 1530,
+      "target": "rigid",
+      "target_support": 19422,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 10.01262454,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 1,
+      "premises": [
+        "short_binary_closure_size_ge_38"
+      ],
+      "statement_id": "stmt_6a398fb86e2a33afd8a2",
+      "support": 1032,
+      "target": "short_binary_closure_size_ge_24",
+      "target_support": 13230,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 10.01262454,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 1,
+      "premises": [
+        "short_binary_closure_size_ge_38"
+      ],
+      "statement_id": "stmt_4e9baa6c2a45a93db7ec",
+      "support": 1032,
+      "target": "simple",
+      "target_support": 16009,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 10.01262454,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 1,
+      "premises": [
+        "short_binary_closure_size_ge_38"
+      ],
+      "statement_id": "stmt_f55a70be761c2f78609a",
+      "support": 1032,
+      "target": "unary_clone_size_ge_15",
+      "target_support": 3816,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 9.51175265,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 1,
+      "premises": [
+        "idempotent"
+      ],
+      "statement_id": "stmt_5ab901b2e8e2a5ebad8e",
+      "support": 729,
+      "target": "proper_subalgebra_count_ge_3",
+      "target_support": 4185,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 9.51175265,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 1,
+      "premises": [
+        "idempotent"
+      ],
+      "statement_id": "stmt_729d69684bc259ee3b32",
+      "support": 729,
+      "target": "surjective",
+      "target_support": 18150,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 9.45738088,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 1,
+      "premises": [
+        "has_short_full_semilattice"
+      ],
+      "statement_id": "stmt_25a33bd97f886082add8",
+      "support": 702,
+      "target": "essential_both",
+      "target_support": 19632,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 9.45738088,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 1,
+      "premises": [
+        "has_short_full_semilattice"
+      ],
+      "statement_id": "stmt_e82a1ecf0851b4ada565",
+      "support": 702,
+      "target": "proper_subalgebra_count_ge_1",
+      "target_support": 15795,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 9.45738088,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 1,
+      "premises": [
+        "has_short_full_semilattice"
+      ],
+      "statement_id": "stmt_22eb0740a68b394d6003",
+      "support": 702,
+      "target": "surjective",
+      "target_support": 18150,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 7.87651695,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 1,
+      "premises": [
+        "orbit_size_eq_3"
+      ],
+      "statement_id": "stmt_6c37f5b5d503f1f55679",
+      "support": 234,
+      "target": "proper_subalgebra_count_ge_1",
+      "target_support": 15795,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 7.19967234,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 1,
+      "premises": [
+        "nontrivial_congruence_count_ge_2"
+      ],
+      "statement_id": "stmt_52da032f3e5e9270ccf6",
+      "support": 146,
+      "target": "nontrivial_congruence_count_ge_1",
+      "target_support": 3674,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 7.19967234,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 1,
+      "premises": [
+        "nontrivial_congruence_count_ge_2"
+      ],
+      "statement_id": "stmt_6010ec07beed4cd55272",
+      "support": 146,
+      "target": "proper_subalgebra_count_ge_1",
+      "target_support": 15795,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 7.17990909,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 1,
+      "premises": [
+        "has_short_quasigroup"
+      ],
+      "statement_id": "stmt_77d44bf73ef12ee8e7cf",
+      "support": 144,
+      "target": "essential_both",
+      "target_support": 19632,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 7.17990909,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 1,
+      "premises": [
+        "has_short_quasigroup"
+      ],
+      "statement_id": "stmt_9a46fe71f3577768cb0f",
+      "support": 144,
+      "target": "simple",
+      "target_support": 16009,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 6.83289001,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 1,
+      "premises": [
+        "associative"
+      ],
+      "statement_id": "stmt_c531b657a65beb30dde2",
+      "support": 113,
+      "target": "proper_subalgebra_count_ge_1",
+      "target_support": 15795,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 6.02236781,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 1,
+      "premises": [
+        "conservative"
+      ],
+      "statement_id": "stmt_750c4d817c071dc5eab2",
+      "support": 64,
+      "target": "idempotent",
+      "target_support": 729,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 5.169925,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 1,
+      "premises": [
+        "band"
+      ],
+      "statement_id": "stmt_ab26b8ea1d38117ef813",
+      "support": 35,
+      "target": "associative",
+      "target_support": 113,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 5.169925,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 1,
+      "premises": [
+        "band"
+      ],
+      "statement_id": "stmt_ccbcec21faa1a6197c6c",
+      "support": 35,
+      "target": "idempotent",
+      "target_support": 729,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 5.08746284,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 1,
+      "premises": [
+        "monoid"
+      ],
+      "statement_id": "stmt_1640e5cbf63a52c5003b",
+      "support": 33,
+      "target": "associative",
+      "target_support": 113,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 5.08746284,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 1,
+      "premises": [
+        "monoid"
+      ],
+      "statement_id": "stmt_6daf3357c493dba9a135",
+      "support": 33,
+      "target": "essential_both",
+      "target_support": 19632,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 5.08746284,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 1,
+      "premises": [
+        "monoid"
+      ],
+      "statement_id": "stmt_95fdd1aba366186d9c0d",
+      "support": 33,
+      "target": "surjective",
+      "target_support": 18150,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 4.80735492,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 1,
+      "premises": [
+        "has_short_group"
+      ],
+      "statement_id": "stmt_6a7ae4bcf9c1fb45e59f",
+      "support": 27,
+      "target": "has_short_quasigroup",
+      "target_support": 144,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 4.80735492,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 1,
+      "premises": [
+        "has_short_group"
+      ],
+      "statement_id": "stmt_9adc673d970bcb2d7b9b",
+      "support": 27,
+      "target": "unary_permutation_count_ge_2",
+      "target_support": 10662,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 4.64385619,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 1,
+      "premises": [
+        "orbit_size_eq_2"
+      ],
+      "statement_id": "stmt_6bc64e4478c8ccfceda0",
+      "support": 24,
+      "target": "simple",
+      "target_support": 16009,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 3.70043972,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 1,
+      "premises": [
+        "quasigroup"
+      ],
+      "statement_id": "stmt_bdac7ad35dc4057d5834",
+      "support": 12,
+      "target": "has_short_quasigroup",
+      "target_support": 144,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 3.70043972,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 1,
+      "premises": [
+        "quasigroup"
+      ],
+      "statement_id": "stmt_e084e5697973fa0ba71e",
+      "support": 12,
+      "target": "medial",
+      "target_support": 369,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 3.32192809,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 1,
+      "premises": [
+        "semilattice"
+      ],
+      "statement_id": "stmt_803fd15b7ecbe94b5bc6",
+      "support": 9,
+      "target": "has_short_full_semilattice",
+      "target_support": 702,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 3.32192809,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 1,
+      "premises": [
+        "semilattice"
+      ],
+      "statement_id": "stmt_4044c5eeb5837b84974d",
+      "support": 9,
+      "target": "medial",
+      "target_support": 369,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 3.32192809,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 1,
+      "premises": [
+        "semilattice"
+      ],
+      "statement_id": "stmt_98477af6fa5ad040d67b",
+      "support": 9,
+      "target": "proper_subalgebra_count_ge_3",
+      "target_support": 4185,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 2.5849625,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 1,
+      "premises": [
+        "nontrivial_congruence_count_eq_3"
+      ],
+      "statement_id": "stmt_8978a1278f3d5a158e52",
+      "support": 5,
+      "target": "medial",
+      "target_support": 369,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 2.5849625,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 1,
+      "premises": [
+        "nontrivial_congruence_count_eq_3"
+      ],
+      "statement_id": "stmt_0f733f4d60d857c12c18",
+      "support": 5,
+      "target": "nontrivial_congruence_count_ge_2",
+      "target_support": 146,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 2.5849625,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 1,
+      "premises": [
+        "nontrivial_congruence_count_eq_3"
+      ],
+      "statement_id": "stmt_9a55ae2a5c8024855dc2",
+      "support": 5,
+      "target": "proper_subalgebra_count_ge_3",
+      "target_support": 4185,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 2.0,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 1,
+      "premises": [
+        "constant"
+      ],
+      "statement_id": "stmt_a285e7dec57559f42a68",
+      "support": 3,
+      "target": "nontrivial_congruence_count_eq_3",
+      "target_support": 5,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 2.0,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 1,
+      "premises": [
+        "constant"
+      ],
+      "statement_id": "stmt_d497291127fe1ff0d5ad",
+      "support": 3,
+      "target": "orbit_size_eq_3",
+      "target_support": 234,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 2.0,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 1,
+      "premises": [
+        "group"
+      ],
+      "statement_id": "stmt_73ac3fa8f203125fc4e8",
+      "support": 3,
+      "target": "monoid",
+      "target_support": 33,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 2.0,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 1,
+      "premises": [
+        "group"
+      ],
+      "statement_id": "stmt_b219b21f258dc2bdd149",
+      "support": 3,
+      "target": "unary_permutation_count_ge_2",
+      "target_support": 10662,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 2.0,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 1,
+      "premises": [
+        "orbit_size_eq_1"
+      ],
+      "statement_id": "stmt_d2b611450413758bd39b",
+      "support": 3,
+      "target": "idempotent",
+      "target_support": 729,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 2.0,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 1,
+      "premises": [
+        "orbit_size_eq_1"
+      ],
+      "statement_id": "stmt_46059e6459444b1930b4",
+      "support": 3,
+      "target": "medial",
+      "target_support": 369,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 7.06355384,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 2,
+      "premises": [
+        "rigid",
+        "surjective"
+      ],
+      "statement_id": "stmt_eae0ceb780a36be6c093",
+      "support": 17892,
+      "target": "essential_both",
+      "target_support": 19632,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 7.01295908,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 2,
+      "premises": [
+        "has_two_state_term_retraction",
+        "surjective"
+      ],
+      "statement_id": "stmt_377dd248401fb5aab57b",
+      "support": 16680,
+      "target": "short_binary_closure_size_ge_6",
+      "target_support": 19489,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 7.0002201,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 2,
+      "premises": [
+        "essential_both",
+        "unary_clone_size_ge_3"
+      ],
+      "statement_id": "stmt_6ef23cd3f2e5c598eadf",
+      "support": 16388,
+      "target": "short_binary_closure_size_ge_6",
+      "target_support": 19489,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 6.98653475,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 2,
+      "premises": [
+        "has_two_state_term_retraction",
+        "unary_clone_size_ge_3"
+      ],
+      "statement_id": "stmt_2fc14c52c5c1d4055ee5",
+      "support": 16080,
+      "target": "short_binary_closure_size_ge_6",
+      "target_support": 19489,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 6.93638553,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 2,
+      "premises": [
+        "surjective",
+        "unary_clone_size_ge_3"
+      ],
+      "statement_id": "stmt_1e8cecc6198a5b3822ed",
+      "support": 15000,
+      "target": "short_binary_closure_size_ge_6",
+      "target_support": 19489,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 6.78836026,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 2,
+      "premises": [
+        "proper_subalgebra_count_ge_1",
+        "simple"
+      ],
+      "statement_id": "stmt_ff5d5d45a1c50f7d0315",
+      "support": 12217,
+      "target": "essential_both",
+      "target_support": 19632,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 6.68948607,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 2,
+      "premises": [
+        "essential_both",
+        "unary_permutation_count_ge_2"
+      ],
+      "statement_id": "stmt_3c222c0c82d3c3b8513d",
+      "support": 10652,
+      "target": "short_binary_closure_size_ge_6",
+      "target_support": 19489,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 6.65010477,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 2,
+      "premises": [
+        "has_two_state_term_retraction",
+        "unary_permutation_count_ge_2"
+      ],
+      "statement_id": "stmt_39dc13d48c9dd805b2e5",
+      "support": 10086,
+      "target": "unary_clone_size_ge_3",
+      "target_support": 16416,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 6.64860144,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 2,
+      "premises": [
+        "simple",
+        "unary_permutation_count_ge_2"
+      ],
+      "statement_id": "stmt_d6b6ffb63d8363461e63",
+      "support": 10065,
+      "target": "short_binary_closure_size_ge_6",
+      "target_support": 19489,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 6.53043239,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 2,
+      "premises": [
+        "unary_clone_size_ge_9",
+        "unary_permutation_count_ge_2"
+      ],
+      "statement_id": "stmt_481428f23fd7581bb7cf",
+      "support": 8544,
+      "target": "two_state_term_retraction_count_ge_4",
+      "target_support": 8556,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 6.5176573,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 2,
+      "premises": [
+        "simple",
+        "unary_clone_size_ge_9"
+      ],
+      "statement_id": "stmt_c7eff1fadc28e15befa2",
+      "support": 8394,
+      "target": "unary_permutation_count_ge_2",
+      "target_support": 10662,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 6.26970059,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 2,
+      "premises": [
+        "has_short_two_state_meet_bridge",
+        "unary_clone_size_ge_6"
+      ],
+      "statement_id": "stmt_6313d4069f239bc161b1",
+      "support": 5952,
+      "target": "short_binary_closure_size_ge_12",
+      "target_support": 18463,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 5.98469326,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 2,
+      "premises": [
+        "proper_subalgebra_count_ge_3",
+        "short_binary_closure_size_ge_6"
+      ],
+      "statement_id": "stmt_3c2db650923446c8d271",
+      "support": 4009,
+      "target": "essential_both",
+      "target_support": 19632,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 5.94113046,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 2,
+      "premises": [
+        "simple",
+        "unary_clone_size_ge_15"
+      ],
+      "statement_id": "stmt_5058f0a13aac8e383fe0",
+      "support": 3774,
+      "target": "full_unary_clone",
+      "target_support": 3774,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 5.22817721,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 2,
+      "premises": [
+        "proper_subalgebra_count_ge_3",
+        "unary_clone_size_ge_3"
+      ],
+      "statement_id": "stmt_658e695ba8347595265e",
+      "support": 1404,
+      "target": "has_two_state_term_retraction",
+      "target_support": 18024,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 5.14327888,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 2,
+      "premises": [
+        "proper_subalgebra_count_ge_3",
+        "short_binary_closure_size_ge_24"
+      ],
+      "statement_id": "stmt_223e588a7c3642457ead",
+      "support": 1248,
+      "target": "has_two_state_term_retraction",
+      "target_support": 18024,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 5.14327888,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 2,
+      "premises": [
+        "proper_subalgebra_count_ge_3",
+        "short_binary_closure_size_ge_24"
+      ],
+      "statement_id": "stmt_78243d1f0c09569ef9be",
+      "support": 1248,
+      "target": "surjective",
+      "target_support": 18150,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 5.08933243,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 2,
+      "premises": [
+        "output_size_eq_2",
+        "short_binary_closure_size_ge_12"
+      ],
+      "statement_id": "stmt_e115584177e24e7e8749",
+      "support": 1158,
+      "target": "unary_clone_size_ge_3",
+      "target_support": 16416,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 4.91723552,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 2,
+      "premises": [
+        "nontrivial_congruence_count_ge_1",
+        "short_binary_closure_size_ge_24"
+      ],
+      "statement_id": "stmt_43b4d672e067592302d7",
+      "support": 912,
+      "target": "rigid",
+      "target_support": 19422,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 4.72250742,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 2,
+      "premises": [
+        "commutative",
+        "rigid"
+      ],
+      "statement_id": "stmt_ef0c25d837b7d769f0fe",
+      "support": 696,
+      "target": "essential_both",
+      "target_support": 19632,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 4.71313238,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 2,
+      "premises": [
+        "commutative",
+        "short_binary_closure_size_ge_6"
+      ],
+      "statement_id": "stmt_9d08599dc3a9e9a76a0a",
+      "support": 687,
+      "target": "essential_both",
+      "target_support": 19632,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 4.67767555,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 2,
+      "premises": [
+        "nontrivial_congruence_count_ge_1",
+        "unary_clone_size_ge_6"
+      ],
+      "statement_id": "stmt_6b9c96ff426fd8b991ac",
+      "support": 654,
+      "target": "short_binary_closure_size_ge_12",
+      "target_support": 18463,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 4.58621375,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 2,
+      "premises": [
+        "commutative",
+        "unary_clone_size_ge_3"
+      ],
+      "statement_id": "stmt_c4c3634e9c750051a5cf",
+      "support": 576,
+      "target": "short_binary_closure_size_ge_6",
+      "target_support": 19489,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 4.53974239,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 2,
+      "premises": [
+        "commutative",
+        "surjective"
+      ],
+      "statement_id": "stmt_d2dfd3b89a139a149877",
+      "support": 540,
+      "target": "essential_both",
+      "target_support": 19632,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 4.4504334,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 2,
+      "premises": [
+        "has_short_full_semilattice",
+        "simple"
+      ],
+      "statement_id": "stmt_f2a288ad100e25fe1d97",
+      "support": 477,
+      "target": "short_binary_closure_size_ge_6",
+      "target_support": 19489,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 4.24792751,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 2,
+      "premises": [
+        "nontrivial_congruence_count_ge_1",
+        "unary_clone_size_ge_9"
+      ],
+      "statement_id": "stmt_0be2d79a6281f373091a",
+      "support": 360,
+      "target": "has_short_two_state_meet_bridge",
+      "target_support": 10272,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 4.21522628,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 2,
+      "premises": [
+        "medial",
+        "nontrivial_congruence_count_ge_1"
+      ],
+      "statement_id": "stmt_83029ea278674edf5a18",
+      "support": 344,
+      "target": "proper_subalgebra_count_ge_1",
+      "target_support": 15795,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 4.14500942,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 2,
+      "premises": [
+        "output_size_eq_2",
+        "short_binary_closure_size_ge_24"
+      ],
+      "statement_id": "stmt_7a36e36b75cbe681264e",
+      "support": 312,
+      "target": "has_two_state_term_retraction",
+      "target_support": 18024,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 4.13104742,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 2,
+      "premises": [
+        "medial",
+        "rigid"
+      ],
+      "statement_id": "stmt_14e9cd7d381d75f25397",
+      "support": 306,
+      "target": "nontrivial_congruence_count_ge_1",
+      "target_support": 3674,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 4.11680984,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 2,
+      "premises": [
+        "commutative",
+        "unary_permutation_count_ge_2"
+      ],
+      "statement_id": "stmt_43acb3d2bb342a702095",
+      "support": 300,
+      "target": "unary_clone_size_ge_3",
+      "target_support": 16416,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 4.07232912,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 2,
+      "premises": [
+        "idempotent",
+        "short_binary_closure_size_ge_12"
+      ],
+      "statement_id": "stmt_598df7fa677c380d793d",
+      "support": 282,
+      "target": "rigid",
+      "target_support": 19422,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 4.07232912,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 2,
+      "premises": [
+        "idempotent",
+        "short_binary_closure_size_ge_12"
+      ],
+      "statement_id": "stmt_4b08686c9350f63581e5",
+      "support": 282,
+      "target": "simple",
+      "target_support": 16009,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 4.04901604,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 2,
+      "premises": [
+        "has_short_full_semilattice",
+        "unary_permutation_count_ge_2"
+      ],
+      "statement_id": "stmt_eedcc9cb7e9b26e0c388",
+      "support": 273,
+      "target": "unary_clone_size_ge_3",
+      "target_support": 16416,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 3.91960189,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 2,
+      "premises": [
+        "commutative",
+        "two_state_term_retraction_count_ge_4"
+      ],
+      "statement_id": "stmt_52d1b63748649cc3ea69",
+      "support": 228,
+      "target": "unary_permutation_count_ge_2",
+      "target_support": 10662,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 3.91008948,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 2,
+      "premises": [
+        "essential_both",
+        "orbit_size_eq_3"
+      ],
+      "statement_id": "stmt_f1fc3dd5634f3bc17794",
+      "support": 225,
+      "target": "surjective",
+      "target_support": 18150,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 3.81831231,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 2,
+      "premises": [
+        "has_short_full_semilattice",
+        "unary_clone_size_ge_6"
+      ],
+      "statement_id": "stmt_5ab1edd4e676fe60f3b9",
+      "support": 198,
+      "target": "simple",
+      "target_support": 16009,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 3.76178098,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 2,
+      "premises": [
+        "orbit_size_eq_3",
+        "short_binary_closure_size_ge_6"
+      ],
+      "statement_id": "stmt_aee61bbdb351a6ad3865",
+      "support": 183,
+      "target": "surjective",
+      "target_support": 18150,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 3.74992294,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 2,
+      "premises": [
+        "output_size_eq_2",
+        "unary_clone_size_ge_6"
+      ],
+      "statement_id": "stmt_89aaac2f81733c9b4646",
+      "support": 180,
+      "target": "unary_clone_size_ge_9",
+      "target_support": 8754,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 3.5849625,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 2,
+      "premises": [
+        "has_short_quasigroup",
+        "short_binary_closure_size_ge_6"
+      ],
+      "statement_id": "stmt_b282d6f1d1fa99055bb5",
+      "support": 143,
+      "target": "unary_permutation_count_ge_2",
+      "target_support": 10662,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 3.5849625,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 2,
+      "premises": [
+        "has_short_quasigroup",
+        "unary_permutation_count_ge_2"
+      ],
+      "statement_id": "stmt_c7a908ac8e1f9490f8e2",
+      "support": 143,
+      "target": "unary_clone_size_ge_3",
+      "target_support": 16416,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 3.49434234,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 2,
+      "premises": [
+        "has_short_full_semilattice",
+        "unary_clone_size_ge_9"
+      ],
+      "statement_id": "stmt_4f57cfcdf15651756185",
+      "support": 126,
+      "target": "short_binary_closure_size_ge_24",
+      "target_support": 13230,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 3.45943162,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 2,
+      "premises": [
+        "has_short_quasigroup",
+        "rigid"
+      ],
+      "statement_id": "stmt_c7793657ad40e919ca7a",
+      "support": 120,
+      "target": "unary_permutation_count_ge_2",
+      "target_support": 10662,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 3.45943162,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 2,
+      "premises": [
+        "has_short_quasigroup",
+        "two_state_term_retraction_count_ge_2"
+      ],
+      "statement_id": "stmt_b76cd2aac67b3b4800b0",
+      "support": 120,
+      "target": "unary_clone_size_ge_9",
+      "target_support": 8754,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 3.45943162,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 2,
+      "premises": [
+        "has_short_quasigroup",
+        "unary_clone_size_ge_9"
+      ],
+      "statement_id": "stmt_fb47ce2b840c997d7e62",
+      "support": 120,
+      "target": "short_binary_closure_size_ge_12",
+      "target_support": 18463,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 3.31467831,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 2,
+      "premises": [
+        "associative",
+        "proper_subalgebra_count_ge_3"
+      ],
+      "statement_id": "stmt_35d1f1ac915d87bd96a1",
+      "support": 98,
+      "target": "nontrivial_congruence_count_ge_1",
+      "target_support": 3674,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 3.25389732,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 2,
+      "premises": [
+        "associative",
+        "rigid"
+      ],
+      "statement_id": "stmt_465242969b9c0ccfabc0",
+      "support": 90,
+      "target": "medial",
+      "target_support": 369,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 3.20469547,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 2,
+      "premises": [
+        "nontrivial_congruence_count_ge_2",
+        "output_size_eq_2"
+      ],
+      "statement_id": "stmt_7e7bdc40534bf3c928f1",
+      "support": 84,
+      "target": "has_two_state_term_retraction",
+      "target_support": 18024,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 3.09491228,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 2,
+      "premises": [
+        "orbit_size_eq_3",
+        "unary_clone_size_ge_3"
+      ],
+      "statement_id": "stmt_7d287cddc443aebb66b0",
+      "support": 72,
+      "target": "unary_permutation_count_ge_2",
+      "target_support": 10662,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 3.05426223,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 2,
+      "premises": [
+        "associative",
+        "nontrivial_congruence_count_ge_2"
+      ],
+      "statement_id": "stmt_c5bcb7dec4d7d5e858d4",
+      "support": 68,
+      "target": "medial",
+      "target_support": 369,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 3.0,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 2,
+      "premises": [
+        "associative",
+        "commutative"
+      ],
+      "statement_id": "stmt_2d28f9382f0a6519e591",
+      "support": 63,
+      "target": "medial",
+      "target_support": 369,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 2.96536867,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 2,
+      "premises": [
+        "nontrivial_congruence_count_ge_2",
+        "unary_clone_size_ge_3"
+      ],
+      "statement_id": "stmt_c8372d69580dfefd863a",
+      "support": 60,
+      "target": "output_size_eq_2",
+      "target_support": 1530,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 2.9534453,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 2,
+      "premises": [
+        "nontrivial_congruence_count_ge_2",
+        "surjective"
+      ],
+      "statement_id": "stmt_bc09f15d7decf6a5c0e8",
+      "support": 59,
+      "target": "proper_subalgebra_count_ge_3",
+      "target_support": 4185,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 2.85021986,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 2,
+      "premises": [
+        "associative",
+        "short_binary_closure_size_ge_6"
+      ],
+      "statement_id": "stmt_4b721e8c5d995f6bae11",
+      "support": 51,
+      "target": "essential_both",
+      "target_support": 19632,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 2.85021986,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 2,
+      "premises": [
+        "associative",
+        "short_binary_closure_size_ge_6"
+      ],
+      "statement_id": "stmt_d8cc501c5c271e319cb7",
+      "support": 51,
+      "target": "medial",
+      "target_support": 369,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 2.71313238,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 2,
+      "premises": [
+        "has_short_two_state_meet_bridge",
+        "medial"
+      ],
+      "statement_id": "stmt_5368c6cf4139acbed2bc",
+      "support": 42,
+      "target": "associative",
+      "target_support": 113,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 2.71313238,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 2,
+      "premises": [
+        "has_short_two_state_meet_bridge",
+        "medial"
+      ],
+      "statement_id": "stmt_8a7d64ecb10e61e1e40c",
+      "support": 42,
+      "target": "proper_subalgebra_count_ge_3",
+      "target_support": 4185,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 2.60472668,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 2,
+      "premises": [
+        "has_short_quasigroup",
+        "unary_clone_size_ge_15"
+      ],
+      "statement_id": "stmt_fe248be947f8d037a898",
+      "support": 36,
+      "target": "short_binary_closure_size_ge_24",
+      "target_support": 13230,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 2.5849625,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 2,
+      "premises": [
+        "associative",
+        "idempotent"
+      ],
+      "statement_id": "stmt_59933498738cb4cbed43",
+      "support": 35,
+      "target": "band",
+      "target_support": 35,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 2.40367746,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 2,
+      "premises": [
+        "medial",
+        "monoid"
+      ],
+      "statement_id": "stmt_5ed6d88256c37919acec",
+      "support": 27,
+      "target": "commutative",
+      "target_support": 729,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 2.32192809,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 2,
+      "premises": [
+        "medial",
+        "short_binary_closure_size_ge_12"
+      ],
+      "statement_id": "stmt_9d28fc57974ff51a4c9f",
+      "support": 24,
+      "target": "rigid",
+      "target_support": 19422,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 2.32192809,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 2,
+      "premises": [
+        "medial",
+        "short_binary_closure_size_ge_12"
+      ],
+      "statement_id": "stmt_2895e094706b080bfd92",
+      "support": 24,
+      "target": "unary_clone_size_ge_3",
+      "target_support": 16416,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 2.29248125,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 2,
+      "premises": [
+        "idempotent",
+        "nontrivial_congruence_count_ge_2"
+      ],
+      "statement_id": "stmt_5d3bd29db8ba54e04e7d",
+      "support": 23,
+      "target": "medial",
+      "target_support": 369,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 2.22971581,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 2,
+      "premises": [
+        "associative",
+        "unary_clone_size_ge_3"
+      ],
+      "statement_id": "stmt_23e449299f72571ce0b7",
+      "support": 21,
+      "target": "commutative",
+      "target_support": 729,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 2.22971581,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 2,
+      "premises": [
+        "has_short_quasigroup",
+        "orbit_size_eq_3"
+      ],
+      "statement_id": "stmt_4f11eb2320977acb0473",
+      "support": 21,
+      "target": "unary_permutation_count_ge_2",
+      "target_support": 10662,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 2.12396376,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 2,
+      "premises": [
+        "conservative",
+        "orbit_size_eq_3"
+      ],
+      "statement_id": "stmt_efbe6d11356f2d607669",
+      "support": 18,
+      "target": "nontrivial_congruence_count_ge_1",
+      "target_support": 3674,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 2.12396376,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 2,
+      "premises": [
+        "orbit_size_eq_2",
+        "unary_clone_size_ge_3"
+      ],
+      "statement_id": "stmt_371a0bc6128909eb3046",
+      "support": 18,
+      "target": "unary_permutation_count_ge_2",
+      "target_support": 10662,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 2.12396376,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 2,
+      "premises": [
+        "orbit_size_eq_2",
+        "unary_permutation_count_ge_2"
+      ],
+      "statement_id": "stmt_fa6e7af9034da0e42ce0",
+      "support": 18,
+      "target": "unary_clone_size_ge_3",
+      "target_support": 16416,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 2.0,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 2,
+      "premises": [
+        "has_short_group",
+        "proper_subalgebra_count_ge_1"
+      ],
+      "statement_id": "stmt_d516f6f404e87a909ea3",
+      "support": 15,
+      "target": "orbit_size_eq_3",
+      "target_support": 234,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 1.9534453,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 2,
+      "premises": [
+        "conservative",
+        "medial"
+      ],
+      "statement_id": "stmt_c46bbb958a3d8e56945e",
+      "support": 14,
+      "target": "band",
+      "target_support": 35,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 1.85021986,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 2,
+      "premises": [
+        "conservative",
+        "short_binary_closure_size_ge_6"
+      ],
+      "statement_id": "stmt_d216d6bf0a106563ed71",
+      "support": 12,
+      "target": "rigid",
+      "target_support": 19422,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 1.85021986,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 2,
+      "premises": [
+        "conservative",
+        "short_binary_closure_size_ge_6"
+      ],
+      "statement_id": "stmt_51cb1907927a970cce58",
+      "support": 12,
+      "target": "simple",
+      "target_support": 16009,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 1.85021986,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 2,
+      "premises": [
+        "has_short_full_semilattice",
+        "medial"
+      ],
+      "statement_id": "stmt_58e95c1d6ae4b6d3252c",
+      "support": 12,
+      "target": "commutative",
+      "target_support": 729,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 1.85021986,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 2,
+      "premises": [
+        "has_short_group",
+        "short_binary_closure_size_ge_24"
+      ],
+      "statement_id": "stmt_a07feb441c73b470f98b",
+      "support": 12,
+      "target": "unary_clone_size_ge_9",
+      "target_support": 8754,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 1.85021986,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 2,
+      "premises": [
+        "has_short_group",
+        "unary_clone_size_ge_9"
+      ],
+      "statement_id": "stmt_995d05c81e4a2224b66c",
+      "support": 12,
+      "target": "has_short_two_state_meet_bridge",
+      "target_support": 10272,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 1.85021986,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 2,
+      "premises": [
+        "has_short_group",
+        "unary_clone_size_ge_9"
+      ],
+      "statement_id": "stmt_b14f7a0daac023f32c6d",
+      "support": 12,
+      "target": "unary_clone_size_ge_15",
+      "target_support": 3816,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 1.85021986,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 2,
+      "premises": [
+        "has_short_quasigroup",
+        "medial"
+      ],
+      "statement_id": "stmt_c29c85cb0b83be835caa",
+      "support": 12,
+      "target": "quasigroup",
+      "target_support": 12,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 1.85021986,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 2,
+      "premises": [
+        "idempotent",
+        "monoid"
+      ],
+      "statement_id": "stmt_a6a355b3286264b142d3",
+      "support": 12,
+      "target": "conservative",
+      "target_support": 64,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 1.85021986,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 2,
+      "premises": [
+        "nontrivial_congruence_count_ge_2",
+        "orbit_size_eq_3"
+      ],
+      "statement_id": "stmt_6e8f9f2e696a2464f2dc",
+      "support": 12,
+      "target": "proper_subalgebra_count_ge_3",
+      "target_support": 4185,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 1.85021986,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 2,
+      "premises": [
+        "nontrivial_congruence_count_ge_2",
+        "short_binary_closure_size_ge_12"
+      ],
+      "statement_id": "stmt_1a8bd3542d10db73c86f",
+      "support": 12,
+      "target": "commutative",
+      "target_support": 729,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 1.85021986,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 2,
+      "premises": [
+        "nontrivial_congruence_count_ge_2",
+        "short_binary_closure_size_ge_12"
+      ],
+      "statement_id": "stmt_ef9c66d4a96600768f8b",
+      "support": 12,
+      "target": "has_short_two_state_meet_bridge",
+      "target_support": 10272,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 1.85021986,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 2,
+      "premises": [
+        "nontrivial_congruence_count_ge_2",
+        "short_binary_closure_size_ge_12"
+      ],
+      "statement_id": "stmt_994f39920552440a4acd",
+      "support": 12,
+      "target": "unary_clone_size_ge_3",
+      "target_support": 16416,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 1.85021986,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 2,
+      "premises": [
+        "orbit_size_eq_3",
+        "short_binary_closure_size_ge_24"
+      ],
+      "statement_id": "stmt_346e4d8335d203ed11b0",
+      "support": 12,
+      "target": "has_short_full_semilattice",
+      "target_support": 702,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 1.72971581,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 2,
+      "premises": [
+        "orbit_size_eq_2",
+        "short_binary_closure_size_ge_12"
+      ],
+      "statement_id": "stmt_cdfa1ee2788b6ad8ca6c",
+      "support": 10,
+      "target": "unary_permutation_count_ge_2",
+      "target_support": 10662,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 1.66096405,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 2,
+      "premises": [
+        "associative",
+        "has_short_full_semilattice"
+      ],
+      "statement_id": "stmt_7fe80335fc144b663513",
+      "support": 9,
+      "target": "semilattice",
+      "target_support": 9,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 1.66096405,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 2,
+      "premises": [
+        "has_short_group",
+        "quasigroup"
+      ],
+      "statement_id": "stmt_2e874947ffa42b6eb8b1",
+      "support": 9,
+      "target": "proper_subalgebra_count_ge_1",
+      "target_support": 15795,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 1.40367746,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 2,
+      "premises": [
+        "commutative",
+        "has_short_quasigroup"
+      ],
+      "statement_id": "stmt_0e40312da86a410de91f",
+      "support": 6,
+      "target": "quasigroup",
+      "target_support": 12,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 1.40367746,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 2,
+      "premises": [
+        "conservative",
+        "has_short_full_semilattice"
+      ],
+      "statement_id": "stmt_8d5074ebb7e0e98a0843",
+      "support": 6,
+      "target": "semilattice",
+      "target_support": 9,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 1.40367746,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 2,
+      "premises": [
+        "has_short_full_semilattice",
+        "has_short_quasigroup"
+      ],
+      "statement_id": "stmt_332e71c809646fa5ed0b",
+      "support": 6,
+      "target": "orbit_size_eq_3",
+      "target_support": 234,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 1.40367746,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 2,
+      "premises": [
+        "has_short_full_semilattice",
+        "has_short_quasigroup"
+      ],
+      "statement_id": "stmt_ee548b54011ddd48f958",
+      "support": 6,
+      "target": "short_binary_closure_size_ge_24",
+      "target_support": 13230,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 1.40367746,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 2,
+      "premises": [
+        "medial",
+        "orbit_size_eq_2"
+      ],
+      "statement_id": "stmt_7c50144827d8b405a94f",
+      "support": 6,
+      "target": "unary_permutation_count_ge_2",
+      "target_support": 10662,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 1.40367746,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 2,
+      "premises": [
+        "orbit_size_eq_2",
+        "proper_subalgebra_count_ge_1"
+      ],
+      "statement_id": "stmt_ab29b844f33f715beaba",
+      "support": 6,
+      "target": "proper_subalgebra_count_ge_3",
+      "target_support": 4185,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 1.40367746,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 2,
+      "premises": [
+        "orbit_size_eq_2",
+        "proper_subalgebra_count_ge_3"
+      ],
+      "statement_id": "stmt_582faeba76fbbdfdef35",
+      "support": 6,
+      "target": "idempotent",
+      "target_support": 729,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 1.0,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 2,
+      "premises": [
+        "associative",
+        "simple"
+      ],
+      "statement_id": "stmt_193b23ebeadfd46bad0e",
+      "support": 3,
+      "target": "unary_permutation_count_ge_2",
+      "target_support": 10662,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 1.0,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 2,
+      "premises": [
+        "associative",
+        "unary_permutation_count_ge_2"
+      ],
+      "statement_id": "stmt_9f8f121773e04d46a70c",
+      "support": 3,
+      "target": "unary_clone_size_ge_3",
+      "target_support": 16416,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 1.0,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 2,
+      "premises": [
+        "commutative",
+        "nontrivial_congruence_count_eq_3"
+      ],
+      "statement_id": "stmt_b97ccb2323426c8c6b34",
+      "support": 3,
+      "target": "orbit_size_eq_3",
+      "target_support": 234,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 1.0,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 2,
+      "premises": [
+        "nontrivial_congruence_count_eq_3",
+        "orbit_size_eq_3"
+      ],
+      "statement_id": "stmt_f02438fad07997a6318b",
+      "support": 3,
+      "target": "constant",
+      "target_support": 3,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 0.79248125,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 2,
+      "premises": [
+        "conservative",
+        "orbit_size_eq_2"
+      ],
+      "statement_id": "stmt_fc5a856861ad18c3c9b4",
+      "support": 2,
+      "target": "commutative",
+      "target_support": 729,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 0.79248125,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 2,
+      "premises": [
+        "has_short_quasigroup",
+        "orbit_size_eq_2"
+      ],
+      "statement_id": "stmt_a78fc50877f09caef409",
+      "support": 2,
+      "target": "quasigroup",
+      "target_support": 12,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 0.79248125,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 2,
+      "premises": [
+        "nontrivial_congruence_count_eq_3",
+        "surjective"
+      ],
+      "statement_id": "stmt_fca4ae0f045ae70326f0",
+      "support": 2,
+      "target": "orbit_size_eq_1",
+      "target_support": 3,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 0.79248125,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 2,
+      "premises": [
+        "nontrivial_congruence_count_ge_1",
+        "orbit_size_eq_1"
+      ],
+      "statement_id": "stmt_30c47707cba66a8be9cb",
+      "support": 2,
+      "target": "nontrivial_congruence_count_ge_2",
+      "target_support": 146,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 0.79248125,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 2,
+      "premises": [
+        "nontrivial_congruence_count_ge_2",
+        "orbit_size_eq_1"
+      ],
+      "statement_id": "stmt_dd2bcac24112dad7211a",
+      "support": 2,
+      "target": "conservative",
+      "target_support": 64,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 0.79248125,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 2,
+      "premises": [
+        "nontrivial_congruence_count_ge_2",
+        "orbit_size_eq_1"
+      ],
+      "statement_id": "stmt_2247e90eb05b877ea63a",
+      "support": 2,
+      "target": "nontrivial_congruence_count_eq_3",
+      "target_support": 5,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 4.59515082,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 3,
+      "premises": [
+        "proper_subalgebra_count_ge_1",
+        "short_binary_closure_size_ge_6",
+        "surjective"
+      ],
+      "statement_id": "stmt_9dade9e2a27b19929d03",
+      "support": 14119,
+      "target": "essential_both",
+      "target_support": 19632,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 4.58791036,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 3,
+      "premises": [
+        "rigid",
+        "simple",
+        "unary_clone_size_ge_3"
+      ],
+      "statement_id": "stmt_973dda09021bb9afdcdc",
+      "support": 13908,
+      "target": "has_two_state_term_retraction",
+      "target_support": 18024,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 4.43340318,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 3,
+      "premises": [
+        "rigid",
+        "unary_clone_size_ge_3",
+        "unary_permutation_count_ge_2"
+      ],
+      "statement_id": "stmt_12855e45c0aae60ac278",
+      "support": 10086,
+      "target": "two_state_term_retraction_count_ge_2",
+      "target_support": 15120,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 4.31897353,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 3,
+      "premises": [
+        "has_short_two_state_meet_bridge",
+        "surjective",
+        "two_state_term_retraction_count_ge_2"
+      ],
+      "statement_id": "stmt_fb3b18ddf500600e3192",
+      "support": 7950,
+      "target": "short_binary_closure_size_ge_12",
+      "target_support": 18463,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 4.30460813,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 3,
+      "premises": [
+        "short_binary_closure_size_ge_24",
+        "surjective",
+        "unary_clone_size_ge_9"
+      ],
+      "statement_id": "stmt_9caf6cfa6adaa0b49a93",
+      "support": 7716,
+      "target": "two_state_term_retraction_count_ge_4",
+      "target_support": 8556,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 4.06910648,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 3,
+      "premises": [
+        "proper_subalgebra_count_ge_1",
+        "surjective",
+        "unary_clone_size_ge_9"
+      ],
+      "statement_id": "stmt_e1d8da2204fb05a4b508",
+      "support": 4728,
+      "target": "unary_permutation_count_ge_2",
+      "target_support": 10662,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 3.66218438,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 3,
+      "premises": [
+        "nontrivial_congruence_count_ge_1",
+        "short_binary_closure_size_ge_6",
+        "surjective"
+      ],
+      "statement_id": "stmt_b1e3156248fe10126138",
+      "support": 2028,
+      "target": "essential_both",
+      "target_support": 19632,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 3.29978564,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 3,
+      "premises": [
+        "proper_subalgebra_count_ge_3",
+        "surjective",
+        "two_state_term_retraction_count_ge_2"
+      ],
+      "statement_id": "stmt_7078b28097c4d0bf19fe",
+      "support": 954,
+      "target": "short_binary_closure_size_ge_12",
+      "target_support": 18463,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 3.29063508,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 3,
+      "premises": [
+        "nontrivial_congruence_count_ge_1",
+        "proper_subalgebra_count_ge_3",
+        "short_binary_closure_size_ge_12"
+      ],
+      "statement_id": "stmt_acae8fbba5cb9acaafe5",
+      "support": 936,
+      "target": "has_two_state_term_retraction",
+      "target_support": 18024,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 3.22118603,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 3,
+      "premises": [
+        "nontrivial_congruence_count_ge_1",
+        "surjective",
+        "two_state_term_retraction_count_ge_2"
+      ],
+      "statement_id": "stmt_a799e665190d5ffef889",
+      "support": 810,
+      "target": "short_binary_closure_size_ge_12",
+      "target_support": 18463,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 3.08658109,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 3,
+      "premises": [
+        "proper_subalgebra_count_ge_3",
+        "short_binary_closure_size_ge_24",
+        "unary_clone_size_ge_3"
+      ],
+      "statement_id": "stmt_ff71866e0924061f7988",
+      "support": 612,
+      "target": "two_state_term_retraction_count_ge_2",
+      "target_support": 15120,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 2.88487868,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 3,
+      "premises": [
+        "has_short_full_semilattice",
+        "rigid",
+        "unary_clone_size_ge_3"
+      ],
+      "statement_id": "stmt_94c4828333f787cbae70",
+      "support": 402,
+      "target": "short_binary_closure_size_ge_12",
+      "target_support": 18463,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 2.87766507,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 3,
+      "premises": [
+        "has_short_full_semilattice",
+        "has_two_state_term_retraction",
+        "simple"
+      ],
+      "statement_id": "stmt_ce642583ffc986585fe4",
+      "support": 396,
+      "target": "short_binary_closure_size_ge_12",
+      "target_support": 18463,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 2.83195168,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 3,
+      "premises": [
+        "commutative",
+        "rigid",
+        "simple"
+      ],
+      "statement_id": "stmt_c90006141e53875e1942",
+      "support": 360,
+      "target": "has_two_state_term_retraction",
+      "target_support": 18024,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 2.82389174,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 3,
+      "premises": [
+        "has_short_full_semilattice",
+        "rigid",
+        "short_binary_closure_size_ge_24"
+      ],
+      "statement_id": "stmt_e631e344bcd12f479cf2",
+      "support": 354,
+      "target": "has_two_state_term_retraction",
+      "target_support": 18024,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 2.72497523,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 3,
+      "premises": [
+        "has_short_full_semilattice",
+        "has_short_two_state_meet_bridge",
+        "unary_clone_size_ge_3"
+      ],
+      "statement_id": "stmt_bbc8aa4e2cb65d4938dd",
+      "support": 288,
+      "target": "two_state_term_retraction_count_ge_2",
+      "target_support": 15120,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 2.61306793,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 3,
+      "premises": [
+        "commutative",
+        "unary_clone_size_ge_6",
+        "unary_permutation_count_ge_2"
+      ],
+      "statement_id": "stmt_404b31c41777c5fa9d0a",
+      "support": 228,
+      "target": "unary_clone_size_ge_9",
+      "target_support": 8754,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 2.53081901,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 3,
+      "premises": [
+        "medial",
+        "nontrivial_congruence_count_ge_1",
+        "unary_clone_size_ge_3"
+      ],
+      "statement_id": "stmt_7f33b58ed16185e7718c",
+      "support": 192,
+      "target": "rigid",
+      "target_support": 19422,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 2.53081901,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 3,
+      "premises": [
+        "medial",
+        "rigid",
+        "unary_clone_size_ge_3"
+      ],
+      "statement_id": "stmt_a831239a72a341f348cb",
+      "support": 192,
+      "target": "output_size_eq_2",
+      "target_support": 1530,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 2.51563149,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 3,
+      "premises": [
+        "has_short_full_semilattice",
+        "proper_subalgebra_count_ge_3",
+        "short_binary_closure_size_ge_12"
+      ],
+      "statement_id": "stmt_67adb1119af946b03eff",
+      "support": 186,
+      "target": "rigid",
+      "target_support": 19422,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 2.49994863,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 3,
+      "premises": [
+        "has_short_full_semilattice",
+        "has_two_state_term_retraction",
+        "proper_subalgebra_count_ge_3"
+      ],
+      "statement_id": "stmt_c74436a0a24319400e87",
+      "support": 180,
+      "target": "has_short_two_state_meet_bridge",
+      "target_support": 10272,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 2.46695981,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 3,
+      "premises": [
+        "commutative",
+        "nontrivial_congruence_count_ge_1",
+        "short_binary_closure_size_ge_12"
+      ],
+      "statement_id": "stmt_9674ce3afd8c46c89827",
+      "support": 168,
+      "target": "rigid",
+      "target_support": 19422,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 2.44957605,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 3,
+      "premises": [
+        "has_short_full_semilattice",
+        "short_binary_closure_size_ge_24",
+        "unary_clone_size_ge_6"
+      ],
+      "statement_id": "stmt_b46159f066366e797fcb",
+      "support": 162,
+      "target": "unary_permutation_count_ge_2",
+      "target_support": 10662,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 2.32956156,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 3,
+      "premises": [
+        "has_short_full_semilattice",
+        "has_two_state_term_retraction",
+        "nontrivial_congruence_count_ge_1"
+      ],
+      "statement_id": "stmt_ca201c2802d7758c37ae",
+      "support": 126,
+      "target": "has_short_two_state_meet_bridge",
+      "target_support": 10272,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 2.30628775,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 3,
+      "premises": [
+        "has_short_full_semilattice",
+        "has_short_two_state_meet_bridge",
+        "unary_clone_size_ge_6"
+      ],
+      "statement_id": "stmt_d2721e13e1eeca81a619",
+      "support": 120,
+      "target": "unary_permutation_count_ge_2",
+      "target_support": 10662,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 2.28183002,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 3,
+      "premises": [
+        "has_short_full_semilattice",
+        "nontrivial_congruence_count_ge_1",
+        "short_binary_closure_size_ge_12"
+      ],
+      "statement_id": "stmt_7f98f47b987f5010f7f4",
+      "support": 114,
+      "target": "rigid",
+      "target_support": 19422,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 2.24264015,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 3,
+      "premises": [
+        "orbit_size_eq_3",
+        "proper_subalgebra_count_ge_3",
+        "surjective"
+      ],
+      "statement_id": "stmt_3f68d1fb63df8fcf7250",
+      "support": 105,
+      "target": "essential_both",
+      "target_support": 19632,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 2.16926488,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 3,
+      "premises": [
+        "commutative",
+        "output_size_eq_2",
+        "short_binary_closure_size_ge_12"
+      ],
+      "statement_id": "stmt_d7d49c11ba954d4890bb",
+      "support": 90,
+      "target": "has_two_state_term_retraction",
+      "target_support": 18024,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 2.16926488,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 3,
+      "premises": [
+        "nontrivial_congruence_count_ge_2",
+        "rigid",
+        "short_binary_closure_size_ge_6"
+      ],
+      "statement_id": "stmt_9d468b698462f8ff7658",
+      "support": 90,
+      "target": "has_two_state_term_retraction",
+      "target_support": 18024,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 2.06327485,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 3,
+      "premises": [
+        "medial",
+        "rigid",
+        "surjective"
+      ],
+      "statement_id": "stmt_6d8b298d18df25ad28a1",
+      "support": 72,
+      "target": "proper_subalgebra_count_ge_3",
+      "target_support": 4185,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 2.02202973,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 3,
+      "premises": [
+        "commutative",
+        "nontrivial_congruence_count_ge_1",
+        "unary_clone_size_ge_6"
+      ],
+      "statement_id": "stmt_6cc59897fb84e1ca1dc0",
+      "support": 66,
+      "target": "has_short_two_state_meet_bridge",
+      "target_support": 10272,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 2.01479804,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 3,
+      "premises": [
+        "associative",
+        "nontrivial_congruence_count_ge_1",
+        "surjective"
+      ],
+      "statement_id": "stmt_6190a2510d46c1c61f6d",
+      "support": 65,
+      "target": "proper_subalgebra_count_ge_3",
+      "target_support": 4185,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 1.99242664,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 3,
+      "premises": [
+        "medial",
+        "nontrivial_congruence_count_ge_2",
+        "proper_subalgebra_count_ge_3"
+      ],
+      "statement_id": "stmt_24265ccd9a20b6d370fd",
+      "support": 62,
+      "target": "associative",
+      "target_support": 113,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 1.97691245,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 3,
+      "premises": [
+        "commutative",
+        "proper_subalgebra_count_ge_3",
+        "short_binary_closure_size_ge_12"
+      ],
+      "statement_id": "stmt_2719563cc60b7c17b54b",
+      "support": 60,
+      "target": "has_short_two_state_meet_bridge",
+      "target_support": 10272,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 1.97691245,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 3,
+      "premises": [
+        "nontrivial_congruence_count_ge_2",
+        "output_size_eq_2",
+        "short_binary_closure_size_ge_6"
+      ],
+      "statement_id": "stmt_0a28793501aea84a1216",
+      "support": 60,
+      "target": "unary_clone_size_ge_3",
+      "target_support": 16416,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 1.95266033,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 3,
+      "premises": [
+        "orbit_size_eq_3",
+        "simple",
+        "unary_permutation_count_ge_2"
+      ],
+      "statement_id": "stmt_209fe035fd3cbb0bcda9",
+      "support": 57,
+      "target": "unary_clone_size_ge_3",
+      "target_support": 16416,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 1.9271199,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 3,
+      "premises": [
+        "has_short_full_semilattice",
+        "nontrivial_congruence_count_ge_1",
+        "unary_clone_size_ge_3"
+      ],
+      "statement_id": "stmt_b9fc1af249bf0a6af9b9",
+      "support": 54,
+      "target": "short_binary_closure_size_ge_12",
+      "target_support": 18463,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 1.9271199,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 3,
+      "premises": [
+        "medial",
+        "proper_subalgebra_count_ge_3",
+        "short_binary_closure_size_ge_6"
+      ],
+      "statement_id": "stmt_8628f2e7d2101f4c1d5c",
+      "support": 54,
+      "target": "rigid",
+      "target_support": 19422,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 1.90014657,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 3,
+      "premises": [
+        "essential_both",
+        "medial",
+        "nontrivial_congruence_count_ge_2"
+      ],
+      "statement_id": "stmt_8e67975400c16a61105f",
+      "support": 51,
+      "target": "associative",
+      "target_support": 113,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 1.87156995,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 3,
+      "premises": [
+        "associative",
+        "nontrivial_congruence_count_ge_1",
+        "short_binary_closure_size_ge_6"
+      ],
+      "statement_id": "stmt_2e21efff11467a70d7d3",
+      "support": 48,
+      "target": "rigid",
+      "target_support": 19422,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 1.87156995,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 3,
+      "premises": [
+        "has_two_state_term_retraction",
+        "medial",
+        "output_size_eq_2"
+      ],
+      "statement_id": "stmt_1f1094f9fe0f23d0c90a",
+      "support": 48,
+      "target": "nontrivial_congruence_count_ge_2",
+      "target_support": 146,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 1.80875492,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 3,
+      "premises": [
+        "commutative",
+        "has_two_state_term_retraction",
+        "medial"
+      ],
+      "statement_id": "stmt_c7b70e789762926e2a24",
+      "support": 42,
+      "target": "associative",
+      "target_support": 113,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 1.80875492,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 3,
+      "premises": [
+        "commutative",
+        "medial",
+        "nontrivial_congruence_count_ge_2"
+      ],
+      "statement_id": "stmt_efd2f4343a242827626a",
+      "support": 42,
+      "target": "associative",
+      "target_support": 113,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 1.80875492,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 3,
+      "premises": [
+        "nontrivial_congruence_count_ge_1",
+        "orbit_size_eq_3",
+        "short_binary_closure_size_ge_12"
+      ],
+      "statement_id": "stmt_37fa78400aa1363c3014",
+      "support": 42,
+      "target": "unary_permutation_count_ge_2",
+      "target_support": 10662,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 1.73648446,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 3,
+      "premises": [
+        "associative",
+        "proper_subalgebra_count_ge_3",
+        "short_binary_closure_size_ge_6"
+      ],
+      "statement_id": "stmt_171b94934e371f00c744",
+      "support": 36,
+      "target": "has_two_state_term_retraction",
+      "target_support": 18024,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 1.73648446,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 3,
+      "premises": [
+        "commutative",
+        "nontrivial_congruence_count_ge_2",
+        "proper_subalgebra_count_ge_3"
+      ],
+      "statement_id": "stmt_0eff6c1f65d334d730b5",
+      "support": 36,
+      "target": "medial",
+      "target_support": 369,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 1.73648446,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 3,
+      "premises": [
+        "commutative",
+        "proper_subalgebra_count_ge_3",
+        "two_state_term_retraction_count_ge_2"
+      ],
+      "statement_id": "stmt_ed9353d857d3c0302c90",
+      "support": 36,
+      "target": "has_short_two_state_meet_bridge",
+      "target_support": 10272,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 1.65139877,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 3,
+      "premises": [
+        "associative",
+        "essential_both",
+        "output_size_eq_2"
+      ],
+      "statement_id": "stmt_fe7e5a43198bcab3990b",
+      "support": 30,
+      "target": "commutative",
+      "target_support": 729,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 1.65139877,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 3,
+      "premises": [
+        "associative",
+        "has_two_state_term_retraction",
+        "surjective"
+      ],
+      "statement_id": "stmt_e5ca8c38cc0a806627da",
+      "support": 30,
+      "target": "has_short_two_state_meet_bridge",
+      "target_support": 10272,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 1.65139877,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 3,
+      "premises": [
+        "associative",
+        "output_size_eq_2",
+        "proper_subalgebra_count_ge_3"
+      ],
+      "statement_id": "stmt_7b62cf23a78a3a6663e8",
+      "support": 30,
+      "target": "nontrivial_congruence_count_ge_2",
+      "target_support": 146,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 1.65139877,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 3,
+      "premises": [
+        "commutative",
+        "nontrivial_congruence_count_ge_2",
+        "short_binary_closure_size_ge_6"
+      ],
+      "statement_id": "stmt_aac03ef6b225c3a8e44a",
+      "support": 30,
+      "target": "rigid",
+      "target_support": 19422,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 1.65139877,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 3,
+      "premises": [
+        "has_short_two_state_meet_bridge",
+        "medial",
+        "short_binary_closure_size_ge_6"
+      ],
+      "statement_id": "stmt_303fd327100ad6a1587a",
+      "support": 30,
+      "target": "surjective",
+      "target_support": 18150,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 1.65139877,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 3,
+      "premises": [
+        "medial",
+        "nontrivial_congruence_count_ge_2",
+        "short_binary_closure_size_ge_6"
+      ],
+      "statement_id": "stmt_bb5a00714f7b2924bde7",
+      "support": 30,
+      "target": "rigid",
+      "target_support": 19422,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 1.65139877,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 3,
+      "premises": [
+        "medial",
+        "proper_subalgebra_count_ge_1",
+        "unary_permutation_count_ge_2"
+      ],
+      "statement_id": "stmt_4fc75d14dbc83d8c33be",
+      "support": 30,
+      "target": "orbit_size_eq_3",
+      "target_support": 234,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 1.60245164,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 3,
+      "premises": [
+        "commutative",
+        "has_short_full_semilattice",
+        "short_binary_closure_size_ge_6"
+      ],
+      "statement_id": "stmt_74da3650991290ba6a91",
+      "support": 27,
+      "target": "unary_permutation_count_ge_2",
+      "target_support": 10662,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 1.54795206,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 3,
+      "premises": [
+        "commutative",
+        "has_short_full_semilattice",
+        "short_binary_closure_size_ge_12"
+      ],
+      "statement_id": "stmt_627f27fa26f982a55e57",
+      "support": 24,
+      "target": "two_state_term_retraction_count_ge_2",
+      "target_support": 15120,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 1.54795206,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 3,
+      "premises": [
+        "commutative",
+        "has_short_full_semilattice",
+        "two_state_term_retraction_count_ge_2"
+      ],
+      "statement_id": "stmt_27be88cb9227d1c7dc3e",
+      "support": 24,
+      "target": "has_short_two_state_meet_bridge",
+      "target_support": 10272,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 1.54795206,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 3,
+      "premises": [
+        "medial",
+        "monoid",
+        "proper_subalgebra_count_ge_3"
+      ],
+      "statement_id": "stmt_283416c54a8e4b8272c2",
+      "support": 24,
+      "target": "rigid",
+      "target_support": 19422,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 1.54795206,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 3,
+      "premises": [
+        "medial",
+        "orbit_size_eq_3",
+        "short_binary_closure_size_ge_6"
+      ],
+      "statement_id": "stmt_565a337a39b14ad03b48",
+      "support": 24,
+      "target": "unary_permutation_count_ge_2",
+      "target_support": 10662,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 1.41597584,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 3,
+      "premises": [
+        "associative",
+        "idempotent",
+        "rigid"
+      ],
+      "statement_id": "stmt_b980ea8e29041247e0c3",
+      "support": 18,
+      "target": "nontrivial_congruence_count_ge_2",
+      "target_support": 146,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 1.41597584,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 3,
+      "premises": [
+        "associative",
+        "nontrivial_congruence_count_ge_1",
+        "orbit_size_eq_3"
+      ],
+      "statement_id": "stmt_207e2e2dabb663b85fb6",
+      "support": 18,
+      "target": "proper_subalgebra_count_ge_3",
+      "target_support": 4185,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 1.41597584,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 3,
+      "premises": [
+        "associative",
+        "nontrivial_congruence_count_ge_2",
+        "short_binary_closure_size_ge_6"
+      ],
+      "statement_id": "stmt_f4abbaa8eced7170ce77",
+      "support": 18,
+      "target": "commutative",
+      "target_support": 729,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 1.41597584,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 3,
+      "premises": [
+        "associative",
+        "orbit_size_eq_3",
+        "surjective"
+      ],
+      "statement_id": "stmt_9ea5bda7575b3b42945b",
+      "support": 18,
+      "target": "essential_both",
+      "target_support": 19632,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 1.41597584,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 3,
+      "premises": [
+        "associative",
+        "output_size_eq_2",
+        "short_binary_closure_size_ge_6"
+      ],
+      "statement_id": "stmt_3f6a8e223d1512e71c40",
+      "support": 18,
+      "target": "unary_clone_size_ge_3",
+      "target_support": 16416,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 1.41597584,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 3,
+      "premises": [
+        "commutative",
+        "idempotent",
+        "rigid"
+      ],
+      "statement_id": "stmt_442f31b2581164e32f21",
+      "support": 18,
+      "target": "nontrivial_congruence_count_ge_1",
+      "target_support": 3674,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 1.41597584,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 3,
+      "premises": [
+        "has_short_two_state_meet_bridge",
+        "medial",
+        "nontrivial_congruence_count_ge_2"
+      ],
+      "statement_id": "stmt_b1ae5e52aaeae2ce7abb",
+      "support": 18,
+      "target": "commutative",
+      "target_support": 729,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 1.41597584,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 3,
+      "premises": [
+        "medial",
+        "short_binary_closure_size_ge_6",
+        "simple"
+      ],
+      "statement_id": "stmt_d08ea63b85e740c01e81",
+      "support": 18,
+      "target": "unary_permutation_count_ge_2",
+      "target_support": 10662,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 1.41597584,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 3,
+      "premises": [
+        "medial",
+        "simple",
+        "unary_permutation_count_ge_2"
+      ],
+      "statement_id": "stmt_d50710e99a2f2bcc3371",
+      "support": 18,
+      "target": "unary_clone_size_ge_3",
+      "target_support": 16416,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 1.41597584,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 3,
+      "premises": [
+        "medial",
+        "surjective",
+        "unary_clone_size_ge_3"
+      ],
+      "statement_id": "stmt_57958d198a1092a5ad7d",
+      "support": 18,
+      "target": "unary_permutation_count_ge_2",
+      "target_support": 10662,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 1.41597584,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 3,
+      "premises": [
+        "medial",
+        "unary_clone_size_ge_3",
+        "unary_permutation_count_ge_2"
+      ],
+      "statement_id": "stmt_26699bbeb23af7b59066",
+      "support": 18,
+      "target": "simple",
+      "target_support": 16009,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 1.33333333,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 3,
+      "premises": [
+        "has_short_full_semilattice",
+        "orbit_size_eq_3",
+        "unary_permutation_count_ge_2"
+      ],
+      "statement_id": "stmt_7857831a7301a8dcefe6",
+      "support": 15,
+      "target": "simple",
+      "target_support": 16009,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 1.33333333,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 3,
+      "premises": [
+        "idempotent",
+        "medial",
+        "orbit_size_eq_3"
+      ],
+      "statement_id": "stmt_733300b0ecbb0cdcf685",
+      "support": 15,
+      "target": "nontrivial_congruence_count_ge_1",
+      "target_support": 3674,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 1.23347991,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 3,
+      "premises": [
+        "has_short_full_semilattice",
+        "orbit_size_eq_3",
+        "short_binary_closure_size_ge_12"
+      ],
+      "statement_id": "stmt_208164d2a2e26e359f14",
+      "support": 12,
+      "target": "short_binary_closure_size_ge_24",
+      "target_support": 13230,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 1.23347991,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 3,
+      "premises": [
+        "has_short_full_semilattice",
+        "orbit_size_eq_3",
+        "short_binary_closure_size_ge_12"
+      ],
+      "statement_id": "stmt_2be2c676a097daaed185",
+      "support": 12,
+      "target": "unary_permutation_count_ge_2",
+      "target_support": 10662,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 1.10730936,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 3,
+      "premises": [
+        "associative",
+        "commutative",
+        "idempotent"
+      ],
+      "statement_id": "stmt_e34994a92e91d66d2214",
+      "support": 9,
+      "target": "semilattice",
+      "target_support": 9,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 1.10730936,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 3,
+      "premises": [
+        "commutative",
+        "has_short_full_semilattice",
+        "proper_subalgebra_count_ge_3"
+      ],
+      "statement_id": "stmt_cb88b7b9abf8dab46354",
+      "support": 9,
+      "target": "semilattice",
+      "target_support": 9,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 1.10730936,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 3,
+      "premises": [
+        "has_short_full_semilattice",
+        "medial",
+        "nontrivial_congruence_count_ge_1"
+      ],
+      "statement_id": "stmt_e1c79dbec245b9ceeb53",
+      "support": 9,
+      "target": "semilattice",
+      "target_support": 9,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 1.10730936,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 3,
+      "premises": [
+        "has_short_full_semilattice",
+        "medial",
+        "proper_subalgebra_count_ge_3"
+      ],
+      "statement_id": "stmt_09afd6ffdf12b9f9ce56",
+      "support": 9,
+      "target": "idempotent",
+      "target_support": 729,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 1.10730936,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 3,
+      "premises": [
+        "has_short_full_semilattice",
+        "medial",
+        "proper_subalgebra_count_ge_3"
+      ],
+      "statement_id": "stmt_32af2ab6563fbf6bc677",
+      "support": 9,
+      "target": "nontrivial_congruence_count_ge_2",
+      "target_support": 146,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 1.10730936,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 3,
+      "premises": [
+        "has_short_full_semilattice",
+        "nontrivial_congruence_count_ge_1",
+        "orbit_size_eq_3"
+      ],
+      "statement_id": "stmt_25c5977c324a4677225b",
+      "support": 9,
+      "target": "nontrivial_congruence_count_ge_2",
+      "target_support": 146,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 1.10730936,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 3,
+      "premises": [
+        "nontrivial_congruence_count_ge_2",
+        "orbit_size_eq_3",
+        "surjective"
+      ],
+      "statement_id": "stmt_496a7adf0f98bc2e53c6",
+      "support": 9,
+      "target": "has_short_full_semilattice",
+      "target_support": 702,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 1.10730936,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 3,
+      "premises": [
+        "proper_subalgebra_count_ge_1",
+        "quasigroup",
+        "unary_permutation_count_ge_2"
+      ],
+      "statement_id": "stmt_6e40888b3ca3053413dd",
+      "support": 9,
+      "target": "has_short_group",
+      "target_support": 27,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 0.93578497,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 3,
+      "premises": [
+        "commutative",
+        "conservative",
+        "nontrivial_congruence_count_ge_1"
+      ],
+      "statement_id": "stmt_7ccb766ec6bc4e44703d",
+      "support": 6,
+      "target": "semilattice",
+      "target_support": 9,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 0.93578497,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 3,
+      "premises": [
+        "commutative",
+        "has_short_full_semilattice",
+        "orbit_size_eq_3"
+      ],
+      "statement_id": "stmt_0209cd73eb981ef2e489",
+      "support": 6,
+      "target": "medial",
+      "target_support": 369,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 0.93578497,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 3,
+      "premises": [
+        "commutative",
+        "orbit_size_eq_2",
+        "short_binary_closure_size_ge_6"
+      ],
+      "statement_id": "stmt_3bd857824a7635a881ee",
+      "support": 6,
+      "target": "unary_permutation_count_ge_2",
+      "target_support": 10662,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 0.93578497,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 3,
+      "premises": [
+        "conservative",
+        "essential_both",
+        "nontrivial_congruence_count_ge_2"
+      ],
+      "statement_id": "stmt_43fdac4db204b5481e37",
+      "support": 6,
+      "target": "rigid",
+      "target_support": 19422,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 0.93578497,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 3,
+      "premises": [
+        "conservative",
+        "nontrivial_congruence_count_ge_2",
+        "rigid"
+      ],
+      "statement_id": "stmt_f7a8539323fc79736cc8",
+      "support": 6,
+      "target": "semilattice",
+      "target_support": 9,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 0.93578497,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 3,
+      "premises": [
+        "has_short_full_semilattice",
+        "medial",
+        "rigid"
+      ],
+      "statement_id": "stmt_164afbb02fdfc03f363e",
+      "support": 6,
+      "target": "monoid",
+      "target_support": 33,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 0.93578497,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 3,
+      "premises": [
+        "medial",
+        "nontrivial_congruence_count_ge_2",
+        "orbit_size_eq_3"
+      ],
+      "statement_id": "stmt_e3698e95e59ee467cdfa",
+      "support": 6,
+      "target": "commutative",
+      "target_support": 729,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 0.93578497,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 3,
+      "premises": [
+        "monoid",
+        "orbit_size_eq_3",
+        "proper_subalgebra_count_ge_3"
+      ],
+      "statement_id": "stmt_b19f86aa14123a843702",
+      "support": 6,
+      "target": "idempotent",
+      "target_support": 729,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 0.93578497,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 3,
+      "premises": [
+        "orbit_size_eq_3",
+        "proper_subalgebra_count_ge_3",
+        "short_binary_closure_size_ge_12"
+      ],
+      "statement_id": "stmt_00e08afa536f6570e106",
+      "support": 6,
+      "target": "simple",
+      "target_support": 16009,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 0.66666667,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 3,
+      "premises": [
+        "associative",
+        "surjective",
+        "unary_clone_size_ge_3"
+      ],
+      "statement_id": "stmt_4a076886dc5644a6e76f",
+      "support": 3,
+      "target": "quasigroup",
+      "target_support": 12,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 0.66666667,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 3,
+      "premises": [
+        "commutative",
+        "orbit_size_eq_3",
+        "quasigroup"
+      ],
+      "statement_id": "stmt_d950ce698d2b26d040a2",
+      "support": 3,
+      "target": "monoid",
+      "target_support": 33,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 0.66666667,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 3,
+      "premises": [
+        "commutative",
+        "orbit_size_eq_3",
+        "short_binary_closure_size_ge_12"
+      ],
+      "statement_id": "stmt_b9d6b5098840955b2703",
+      "support": 3,
+      "target": "simple",
+      "target_support": 16009,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 0.66666667,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 3,
+      "premises": [
+        "commutative",
+        "orbit_size_eq_3",
+        "short_binary_closure_size_ge_12"
+      ],
+      "statement_id": "stmt_ffa9e62acce9e889a7dc",
+      "support": 3,
+      "target": "unary_permutation_count_ge_2",
+      "target_support": 10662,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 0.66666667,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 3,
+      "premises": [
+        "medial",
+        "monoid",
+        "orbit_size_eq_3"
+      ],
+      "statement_id": "stmt_7d15e154a468b1ccdac4",
+      "support": 3,
+      "target": "unary_permutation_count_ge_2",
+      "target_support": 10662,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 0.66666667,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 3,
+      "premises": [
+        "monoid",
+        "orbit_size_eq_3",
+        "short_binary_closure_size_ge_6"
+      ],
+      "statement_id": "stmt_5c1bf3cbea40d4e76b65",
+      "support": 3,
+      "target": "group",
+      "target_support": 3,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 0.52832083,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 3,
+      "premises": [
+        "commutative",
+        "conservative",
+        "simple"
+      ],
+      "statement_id": "stmt_09329c7d8992ecd3f5c5",
+      "support": 2,
+      "target": "orbit_size_eq_2",
+      "target_support": 24,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 0.52832083,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 3,
+      "premises": [
+        "commutative",
+        "orbit_size_eq_2",
+        "proper_subalgebra_count_ge_3"
+      ],
+      "statement_id": "stmt_7a3d3bc0009567cf4914",
+      "support": 2,
+      "target": "conservative",
+      "target_support": 64,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 0.52832083,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 3,
+      "premises": [
+        "essential_both",
+        "medial",
+        "orbit_size_eq_2"
+      ],
+      "statement_id": "stmt_acc79db85ac4aac24174",
+      "support": 2,
+      "target": "commutative",
+      "target_support": 729,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    },
+    {
+      "compression_score": 0.52832083,
+      "kind": "implication",
+      "minimal_counterexample_code": null,
+      "minimal_counterexample_table": null,
+      "minimal_premises": true,
+      "premise_width": 3,
+      "premises": [
+        "essential_both",
+        "medial",
+        "orbit_size_eq_2"
+      ],
+      "statement_id": "stmt_8659fc0dc2bf9507b2c4",
+      "support": 2,
+      "target": "quasigroup",
+      "target_support": 12,
+      "vacuous": false,
+      "valid": true,
+      "violation_count": 0
+    }
+  ],
+  "schema_version": 3,
+  "source_sha256": {
+    "RESULT_THEOREM_MEMORY.json": "450cd3ba93fd8ca576407e444c3850b24830e3cb07fbd4ebada915969f674efb",
+    "theory_memory.py": "fc29cc85a2ee576b81b4b946298a9ec2eb7e023b8e71292348f7086cb4a4fa22",
+    "vocabulary_birth.py": "5760d1d505fd01be355f8445f21e3303ebd408d7334e0939a2bf1cbf102706af"
+  },
+  "title": "Deterministic Closure-Equivalent Irredundant Horn Basis",
+  "version": "3.4.2"
+}

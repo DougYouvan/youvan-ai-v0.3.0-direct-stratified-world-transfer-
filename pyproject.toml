@@ -1,0 +1,84 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "youvan-ai"
+version = "0.3.0"
+description = "Prospective exact theorem transfer to a direct stratified four-state benchmark"
+readme = "README.md"
+requires-python = ">=3.13"
+license = "MIT"
+license-files = ["LICENSES.txt"]
+authors = [{name = "Douglas C. Youvan"}]
+keywords = [
+  "theory-preserving ontogenesis",
+  "finite universal algebra",
+  "term search",
+  "self-training mathematical AI",
+  "verifier-grounded machine learning",
+  "functional completeness",
+  "moduli atlas",
+  "theorem memory",
+  "counterexample generation",
+  "retractions",
+  "semilattices",
+  "groups",
+  "quasigroups",
+  "learned search policy",
+  "conservative extension",
+  "derived predicates",
+  "minimum description length",
+  "semantic replay firewall",
+  "Boolean grammar growth",
+  "propositional entailment",
+  "certified fixed point",
+  "grammar operator selection",
+  "generalized clause memory",
+  "negative consequents",
+  "prospective transfer",
+  "grammar composition",
+  "exception implication",
+  "formula synthesis",
+  "syntax-tree mutation",
+  "prospective rejection",
+  "grammar saturation",
+  "cross-world transfer",
+  "four-element algebras",
+  "calibrated theorem transfer",
+  "matched baseline controls",
+  "shape-identical tie controls",
+  "theorem-ranking ablation",
+  "vocabulary degeneracy audit",
+  "portable predicate language",
+  "direct stratified four-state benchmark",
+  "benchmark-complete theory recall",
+  "monotonic theorem-transfer metric",
+]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.13",
+  "Operating System :: OS Independent",
+]
+
+# This wheel is an importable research library. Data-dependent release commands
+# are intentionally run from the complete source archive, not installed entry points.
+
+[tool.setuptools]
+py-modules = [
+  "atlas",
+  "causal_curriculum",
+  "counterfactual_memory",
+  "cross_world_transfer",
+  "curriculum",
+  "grammar_composition",
+  "grammar_operator_selection",
+  "learned_guide",
+  "reproduce",
+  "self_training_math_ai",
+  "sparse_theorem_transfer",
+  "syntax_tree_mutation",
+  "term_search",
+  "theory_memory",
+  "vocabulary_birth",
+]
